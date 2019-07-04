@@ -1,4 +1,4 @@
-Welcome to the GSC-Field-Application wiki!
+**Welcome to the GSC-Field-Application wiki!**
 
 Test links to NRTube: [How to create a TPK file for use in the GSC Field App](http://nrtube.nrcan.gc.ca/video/1590/How-to-Create-a-TPK)
 
