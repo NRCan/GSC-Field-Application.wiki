@@ -3,7 +3,7 @@
 ## Documentation (coming soon)
 * [Doc1] (link)
 * [Doc2] (link)
-* [Doc3] (link)
+* [Creating a Tile Package (TPK)] (\\S0-ott-nas3\Share\Public\ESS DMDB\Geological Map Flow\Data Collection_GanFeld\Documents\GSC FIELD APP-Creating a TPK.pdf)
 ## Videos
 * [How to Install the GSC Field App](https://youtu.be/Q50Q--ENXvw)
 ### Future videos (coming soon)
