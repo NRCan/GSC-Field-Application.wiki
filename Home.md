@@ -2,7 +2,7 @@
 
 ## Documentation (coming soon)
 * [Doc1] (link)
-* [Doc2] (link)
+* [Installing the GSC Field App](https://gcdocs.gc.ca/nrcan-rncan/llisapi.dll?func=ll&objaction=overview&objid=28319842)
 * [Creating a Tile Package (TPK)](https://gcdocs.gc.ca/nrcan-rncan/llisapi.dll?func=ll&objaction=overview&objid=29765707)
 ## Videos
 * [How to Install the GSC Field App](https://youtu.be/Q50Q--ENXvw)
