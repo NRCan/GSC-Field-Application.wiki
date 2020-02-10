@@ -1,6 +1,6 @@
 # Welcome to the GSC Field Application wiki
 
-([Français](#Bienvenue-sur-le-wiki-de-l'application-terrain-de-la-CGC))
+([Français](#Bienvenue-sur-le-wiki-pour-la-prise-de-notes-sur-le-terrain-de-la-CGC))
 
 ## Documentation (coming soon)
 
@@ -19,13 +19,13 @@
 
 -----------------------
 
-# Bienvenue sur le wiki de l'application terrain de la CGC
+# Bienvenue sur le wiki pour la prise de notes sur le terrain de la CGC
 
 ([English](#Welcome-to-the-GSC-Field-Application-wiki))
 
 ## Documentation (à venir)
 
-* [GSC Field App Users Guide](https://gcdocs.gc.ca/nrcan-rncan/llisapi.dll?func=ll&objaction=overview&objid=48611029)
+* [Guide de l'usager de l'application](https://gcdocs.gc.ca/nrcan-rncan/llisapi.dll?func=ll&objaction=overview&objid=48611029)
 * [Comment installer l'application](https://gcdocs.gc.ca/nrcan-rncan/llisapi.dll?func=ll&objaction=overview&objid=28319842)
 * [Création de Tile Layer Package (.tpk)](https://gcdocs.gc.ca/nrcan-rncan/llisapi.dll?func=ll&objaction=overview&objid=29765707)
 
@@ -35,5 +35,5 @@
 
 ### Prochaines vidéos (À venir)
 
-* [GSC Field App Guide](link)
+* [Guide de l'usager](link)
 * [10 raisons d'utiliser l'application](link)
