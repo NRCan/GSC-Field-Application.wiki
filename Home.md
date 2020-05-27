@@ -8,7 +8,7 @@
 * [Installing the GSC Field App](https://gcdocs.gc.ca/nrcan-rncan/llisapi.dll?func=ll&objaction=overview&objid=28319842)
 * [Creating a Tile Package (TPK)](https://gcdocs.gc.ca/nrcan-rncan/llisapi.dll?func=ll&objaction=overview&objid=29765707)
 
-## Videos![Videos of the GSC Field App](https://www.google.com/imgres?imgurl=https%3A%2F%2Fwww.pinclipart.com%2Fpicdir%2Fmiddle%2F357-3570982_png-play-button-play-video-icon-clipart.png&imgrefurl=https%3A%2F%2Fwww.pinclipart.com%2Fpindetail%2FiihxhwJ_png-play-button-play-video-icon-clipart%2F&tbnid=vDQpw6BvkTqloM&vet=12ahUKEwiH1PiaidXpAhXIVt8KHe9xBu4QMygLegUIARCaAg..i&docid=1x6QVRV4YBozKM&w=880&h=921&q=video%20icon&ved=2ahUKEwiH1PiaidXpAhXIVt8KHe9xBu4QMygLegUIARCaAg)
+## Videos![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.pinclipart.com%2Fpindetail%2FiihxhwJ_png-play-button-play-video-icon-clipart%2F&psig=AOvVaw0elPZ_4A9XcKFTr4dxAPRi&ust=1590704240691000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCKiCjsuJ1ekCFQAAAAAdAAAAABAD)
 
 * [How to Install the GSC Field App](https://youtu.be/Q50Q--ENXvw)
 
