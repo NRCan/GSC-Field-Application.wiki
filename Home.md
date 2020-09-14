@@ -4,9 +4,12 @@
 
 ## Documentation (coming soon)
 
+### Internal Government of Canada document links
 * [GSC Field App Users Guide](https://gcdocs.gc.ca/nrcan-rncan/llisapi.dll?func=ll&objaction=overview&objid=48611029)
-* [Installing the GSC Field App](https://gcdocs.gc.ca/nrcan-rncan/llisapi.dll?func=ll&objaction=overview&objid=28319842)
-* [Creating a Tile Package (TPK)](https://gcdocs.gc.ca/nrcan-rncan/llisapi.dll?func=ll&objaction=overview&objid=29765707)
+* [Installing the GSC Field App](https://gcdocs.gc.ca/nrcan-rncan/llisapi.dll/link/25934617)
+* [Creating a Tile Package (TPK)](https://gcdocs.gc.ca/nrcan-rncan/llisapi.dll/link/29100527)
+
+_**For external links, see latest release package.**_
 
 ## Videos
 
@@ -26,8 +29,8 @@
 ## Documentation (à venir)
 
 * [Guide de l'usager de l'application](https://gcdocs.gc.ca/nrcan-rncan/llisapi.dll?func=ll&objaction=overview&objid=48611029)
-* [Comment installer l'application](https://gcdocs.gc.ca/nrcan-rncan/llisapi.dll?func=ll&objaction=overview&objid=28319842)
-* [Création de Tile Layer Package (.tpk)](https://gcdocs.gc.ca/nrcan-rncan/llisapi.dll?func=ll&objaction=overview&objid=29765707)
+* [Comment installer l'application](https://gcdocs.gc.ca/nrcan-rncan/llisapi.dll/link/25934617)
+* [Création de Tile Layer Package (.tpk)](https://gcdocs.gc.ca/nrcan-rncan/llisapi.dll/link/29100527)
 
 ## Vidéos
 
