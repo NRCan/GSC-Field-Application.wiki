@@ -9,15 +9,15 @@
 * [Installing the GSC Field App](https://gcdocs.gc.ca/nrcan-rncan/llisapi.dll/link/25934617)
 * [Creating a Tile Package (TPK)](https://gcdocs.gc.ca/nrcan-rncan/llisapi.dll/link/29100527)
 
-_**For external links, see latest release package.**_
+_**For external links, see the latest release package.**_
 
 ## Videos
 
 * [How to Install the GSC Field App](https://youtu.be/Q50Q--ENXvw)
+* [Quickstart Guide to the GSC Field App](https://www.youtube.com/watch?v=UCRAa4tPtqs)
 
 ### Future videos (coming soon)
 
-* [GSC Field App Quickstart Guide](link)
 * [Top Ten Reasons to use the GSC Field App](link)
 
 -----------------------
@@ -35,8 +35,8 @@ _**For external links, see latest release package.**_
 ## Vidéos
 
 * [Comment installer l'application](https://youtu.be/Q50Q--ENXvw)
+* [Guide de démarrage rapide de l'application GSC Field](https://www.youtube.com/watch?v=UCRAa4tPtqs)
 
 ### Prochaines vidéos (À venir)
 
-* [Guide de l'usager](link)
 * [10 raisons d'utiliser l'application](link)
