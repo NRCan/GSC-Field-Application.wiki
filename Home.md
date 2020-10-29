@@ -20,6 +20,9 @@ _**For external links, see the latest release package.**_
 
 * [Top Ten Reasons to use the GSC Field App](link)
 
+### [Troubleshooting Guide](https://github.com/NRCan/GSC-Field-Application/wiki/Troubleshooting-Guide)
+
+
 -----------------------
 
 # Bienvenue sur le wiki pour la prise de notes sur le terrain de la CGC
