@@ -11,4 +11,4 @@
 
 > _Powershell.exe -executionpolicy remotesigned -File "Install.ps1"_
 
-Back to Home Page
+[Back to Home Page](https://github.com/NRCan/GSC-Field-Application/wiki)
