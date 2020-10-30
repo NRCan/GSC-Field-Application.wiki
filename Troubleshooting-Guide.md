@@ -19,7 +19,7 @@
 -----------------------
 # Installation
 
-## Certain usager on rapporté le manque de l'option "Run with Powershell" lors d'un clique de droit avec la souris sur le fichier .ps1.
+## Certain usager on rapporté l'option manquante "Run with Powershell" lors d'un clique de droit avec la souris sur le fichier .ps1.
 
 ### Procédure
 
@@ -29,7 +29,7 @@
 
 `cd C:\Users\<user name>\Downloads\GSCFieldApp_1.0.0.0_x64_Debug_Test\GSCFieldApp_1.0.0.0_x64_Debug_Test`
 
-3. Toujorus dans l'invite de commande, installer l'application à l'aide de PowerShell et de certains arguments spéciaux.
+3. Toujours dans l'invite de commande, installer l'application à l'aide de PowerShell et de certains arguments spéciaux.
 
 `Powershell.exe -executionpolicy remotesigned -File "Install.ps1" `
 
