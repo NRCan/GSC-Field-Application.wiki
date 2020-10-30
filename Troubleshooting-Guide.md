@@ -1,6 +1,9 @@
-# User reported a lack of "Run with Powershell" when right-clicking on the .ps1 file
+# Installation
 
-## Solution
+##User reported a lack of "Run with Powershell" when right-clicking on the .ps1 file
+
+### Solution
+
 1. Start a command prompt window by clicking on the Windows Start button and typing 'cmd'.
 
 2. Inside the command prompt window, navigate to the folder containing the install file.
@@ -14,9 +17,12 @@
 [Back to Home Page](https://github.com/NRCan/GSC-Field-Application/wiki)
 
 -----------------------
-# Certain usager on rapporté le manque de l'option "Run with Powershell" lors d'un clique de droit avec la souris sur le fichier .ps1.
+# Installation
 
-## Procédure
+##Certain usager on rapporté le manque de l'option "Run with Powershell" lors d'un clique de droit avec la souris sur le fichier .ps1.
+
+### Procédure
+
 1. Démarrer une invite de commande en appuyant sur le bouton démarré de Windows et taper "cmd".
 
 2. Une fois dans l'invite de commande, naviguer vers le dossier contenant le fichier d'installation (.ps1).
