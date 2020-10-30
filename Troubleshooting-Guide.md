@@ -12,3 +12,19 @@
 > _Powershell.exe -executionpolicy remotesigned -File "Install.ps1"_
 
 [Back to Home Page](https://github.com/NRCan/GSC-Field-Application/wiki)
+
+-----------------------
+# Certain usager on rapporté le manque de l'option "Run with Powershell" lors d'un clique de droit avec la souris sur le fichier .ps1.
+
+## Procédure
+1. Démarrer une invite de commande en appuyant sur le bouton démarré de Windows et taper "cmd".
+
+2. Une fois dans l'invite de commande, naviguer vers le dossier contenant le fichier d'installation (.ps1).
+
+> _cd C:\Users\<user name>\Downloads\GSCFieldApp_1.0.0.0_x64_Debug_Test\GSCFieldApp_1.0.0.0_x64_Debug_Test_
+
+3. Toujorus dans l'invite de commande, installer l'application à l'aide de PowerShell et de certains arguments spéciaux.
+
+> _Powershell.exe -executionpolicy remotesigned -File "Install.ps1"_
+
+[Retour à la page d'accueil](https://github.com/NRCan/GSC-Field-Application/wiki)
