@@ -1,6 +1,6 @@
 # Installation
 
-##User reported a lack of "Run with Powershell" when right-clicking on the .ps1 file
+## User reported a lack of "Run with Powershell" when right-clicking on the .ps1 file
 
 ### Solution
 
@@ -19,7 +19,7 @@
 -----------------------
 # Installation
 
-##Certain usager on rapporté le manque de l'option "Run with Powershell" lors d'un clique de droit avec la souris sur le fichier .ps1.
+## Certain usager on rapporté le manque de l'option "Run with Powershell" lors d'un clique de droit avec la souris sur le fichier .ps1.
 
 ### Procédure
 
