@@ -5,11 +5,11 @@
 
 2. Inside the command prompt window, navigate to the folder containing the install file.
 
-> _cd C:\Users\<user name>\Downloads\GSCFieldApp_1.0.0.0_x64_Debug_Test\GSCFieldApp_1.0.0.0_x64_Debug_Test_
+`cd C:\Users\<user name>\Downloads\GSCFieldApp_1.0.0.0_x64_Debug_Test\GSCFieldApp_1.0.0.0_x64_Debug_Test`
 
 3. Install by calling PowerShell with some special arguments
 
-> _Powershell.exe -executionpolicy remotesigned -File "Install.ps1"_
+`Powershell.exe -executionpolicy remotesigned -File "Install.ps1"`
 
 [Back to Home Page](https://github.com/NRCan/GSC-Field-Application/wiki)
 
@@ -21,10 +21,10 @@
 
 2. Une fois dans l'invite de commande, naviguer vers le dossier contenant le fichier d'installation (.ps1).
 
-> _cd C:\Users\<user name>\Downloads\GSCFieldApp_1.0.0.0_x64_Debug_Test\GSCFieldApp_1.0.0.0_x64_Debug_Test_
+`cd C:\Users\<user name>\Downloads\GSCFieldApp_1.0.0.0_x64_Debug_Test\GSCFieldApp_1.0.0.0_x64_Debug_Test`
 
 3. Toujorus dans l'invite de commande, installer l'application à l'aide de PowerShell et de certains arguments spéciaux.
 
-> _Powershell.exe -executionpolicy remotesigned -File "Install.ps1"_
+`Powershell.exe -executionpolicy remotesigned -File "Install.ps1" `
 
 [Retour à la page d'accueil](https://github.com/NRCan/GSC-Field-Application/wiki)
