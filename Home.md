@@ -35,7 +35,8 @@ _**For external links, see the latest release package.**_
 ## Vidéos
 
 * [Comment installer l'application](https://youtu.be/Q50Q--ENXvw)
-* [Introduction à l’utilisation de GSC Field App](https://www.youtube.com/watch?v=UCRAa4tPtqs)
+* [Introduction à l’utilisation de GSC Field App](https://youtu.be/UCRAa4tPtqs)
+* [Top Ten Features in the GSC Field App](https://youtu.be/Q-L2iQuTulk)
 
 ### Prochaines vidéos (À venir)
 
