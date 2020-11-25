@@ -14,11 +14,8 @@ _**For external links, see the latest release package.**_
 ## Videos
 
 * [How to Install the GSC Field App](https://youtu.be/Q50Q--ENXvw)
-* [Quickstart Guide to the GSC Field App](https://www.youtube.com/watch?v=UCRAa4tPtqs)
-
-### Future videos (coming soon)
-
-* [Top Ten Reasons to use the GSC Field App](link)
+* [Quickstart Guide to the GSC Field App](https://youtu.be/UCRAa4tPtqs)
+* [Top Ten Features in the GSC Field App](https://youtu.be/Q-L2iQuTulk)
 
 ### [Troubleshooting Guide](https://github.com/NRCan/GSC-Field-Application/wiki/Troubleshooting-Guide)
 
