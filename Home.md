@@ -20,7 +20,8 @@ _**For external links, see the latest release package.**_
 
 ### [Troubleshooting Guide](https://github.com/NRCan/GSC-Field-Application/wiki/Troubleshooting-Guide)
 
-## History - The links below refer to previous applications used by the GSC for field data collection.
+## History
+#### The links below refer to previous applications used by the GSC for field data collection.
 
 * [GanFeld user guide: a map-based field data capture system for geologists](https://geoscan.nrcan.gc.ca/starweb/geoscan/servlet.starweb?path=geoscan/shorte.web&search1=R=226214)
 
