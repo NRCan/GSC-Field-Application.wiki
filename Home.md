@@ -50,9 +50,9 @@ _**For external links, see the latest release package.**_
 ### [Guide de dépannage](https://github.com/NRCan/GSC-Field-Application/wiki/Troubleshooting-Guide)
 
 ## Histoire
-#### The links below refer to previous applications used by the GSC for field data collection.
+#### Les liens ci-dessous réfèrent aux anciens systèmes utilisés par la Commission géologique du Canada pour récolter les données sur le terrain. 
 
-* [GanFeld user guide: a map-based field data capture system for geologists](https://geoscan.nrcan.gc.ca/starweb/geoscan/servlet.starweb?path=geoscan/shorte.web&search1=R=226214)
-* [The design of GSC FieldLog: ontology-based software for computer aided geological field mapping](https://geoscan.nrcan.gc.ca/starweb/geoscan/servlet.starweb?path=geoscan/shorte.web&search1=R=209183)
-* [Fieldlog v. 3.0: user's guide and reference](https://geoscan.nrcan.gc.ca/starweb/geoscan/servlet.starweb?path=geoscan/shorte.web&search1=R=212056)
-* [FieldLog: field data management software for field geologists](https://geoscan.nrcan.gc.ca/starweb/geoscan/servlet.starweb?path=geoscan/shorte.web&search1=R=212245)
+* [GanFeld guide de l'usager: un système de collecte de donnée cartographique pour géologue](https://geoscan.nrcan.gc.ca/starweb/geoscan/servlet.starweb?path=geoscan/shorte.web&search1=R=226214)
+* [Concept du FieldLog de la CGC: ontologie du logiciel d'aide à la cartographie sur le terrain](https://geoscan.nrcan.gc.ca/starweb/geoscan/servlet.starweb?path=geoscan/shorte.web&search1=R=209183)
+* [Fieldlog v. 3.0: guide de l'usager et références](https://geoscan.nrcan.gc.ca/starweb/geoscan/servlet.starweb?path=geoscan/shorte.web&search1=R=212056)
+* [FieldLog: Logiciel de gestion de données terrain pour géologues](https://geoscan.nrcan.gc.ca/starweb/geoscan/servlet.starweb?path=geoscan/shorte.web&search1=R=212245)
