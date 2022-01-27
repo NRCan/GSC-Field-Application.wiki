@@ -30,6 +30,7 @@
 * [FieldLog: field data management software for field geologists](https://geoscan.nrcan.gc.ca/starweb/geoscan/servlet.starweb?path=geoscan/shorte.web&search1=R=212245)
 
 -----------------------
+<img align="right" src="https://science.gc.ca/eic/site/063.nsf/vwimages/175_78.jpg/$file/175_78.jpg" width="100" height="100">
 
 # Bienvenue sur le wiki pour la prise de notes sur le terrain de la CGC
 
