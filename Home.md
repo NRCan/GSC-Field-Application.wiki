@@ -1,5 +1,5 @@
-# Welcome to the GSC Field Application wiki
 <img align="right" src="https://science.gc.ca/eic/site/063.nsf/vwimages/175_78.jpg/$file/175_78.jpg" width="100" height="100">
+# Welcome to the GSC Field Application wiki
 
 ([Français](#Bienvenue-sur-le-wiki-pour-la-prise-de-notes-sur-le-terrain-de-la-CGC))
 
