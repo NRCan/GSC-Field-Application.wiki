@@ -1,5 +1,5 @@
 # Welcome to the GSC Field Application wiki
-
+![Geological Survey of Canada logo](https://science.gc.ca/eic/site/063.nsf/vwimages/175_78.jpg/$file/175_78.jpg)
 ([Français](#Bienvenue-sur-le-wiki-pour-la-prise-de-notes-sur-le-terrain-de-la-CGC))
 
 ## Documentation 
