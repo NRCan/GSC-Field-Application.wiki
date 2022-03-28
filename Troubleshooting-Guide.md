@@ -34,3 +34,13 @@
 `Powershell.exe -executionpolicy remotesigned -File "Install.ps1" `
 
 [Retour à la page d'accueil](https://github.com/NRCan/GSC-Field-Application/wiki)
+
+## Python default installation x86 vs x64
+
+For some new desktops or laptops that comes already comes with ArcGIS 10.6, the default python version is the 64 bits version. This breaks the spatialite extension dll that the scripts use to get some features and spatial queries. The current dll stored in extended libraries is made for a 32 bits system, from the time when everyone was working with ArcGIs 10.2.
+
+### SOLUTION:
+
+This bug can be easily fixed by installing this version of Python: https://www.python.org/ftp/python/2.7.14/python-2.7.14.msi
+
+Make sure to select an install path other than the arcgis64x10.6 folder which the installer defaults and make sure to check the option to add python to Path exe.
