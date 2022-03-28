@@ -44,3 +44,18 @@ For some new desktops or laptops that comes already comes with ArcGIS 10.6, the 
 This bug can be easily fixed by installing this version of Python: https://www.python.org/ftp/python/2.7.14/python-2.7.14.msi
 
 Make sure to select an install path other than the arcgis64x10.6 folder which the installer defaults and make sure to check the option to add python to Path exe.
+
+[Back to Home Page](https://github.com/NRCan/GSC-Field-Application/wiki)
+
+-----------------------
+## Installation par défaut de Python x86 vs x64
+
+Pour certains nouveaux ordinateurs de bureau ou portables qui sont déjà livrés avec ArcGIS 10.6, la version par défaut de Python est la version 64 bits. Cela casse la dll d'extension spatialite que les scripts utilisent pour obtenir certaines fonctionnalités et requêtes spatiales. La dll actuelle stockée dans les bibliothèques étendues est faite pour un système 32 bits, de l'époque où tout le monde travaillait avec ArcGIs 10.2.
+
+### SOLUTION :
+
+Ce bogue peut être facilement corrigé en installant cette version de Python : https://www.python.org/ftp/python/2.7.14/python-2.7.14.msi.
+
+Assurez-vous de sélectionner un chemin d'installation autre que le dossier arcgis64x10.6 que l'installateur propose par défaut et assurez-vous de cocher l'option pour ajouter python à Path exe.
+
+[Retour à la page d'accueil](https://github.com/NRCan/GSC-Field-Application/wiki)
