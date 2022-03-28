@@ -14,7 +14,7 @@
 
 `Powershell.exe -executionpolicy remotesigned -File "Install.ps1"`
 
-[Back to Home Page](https://github.com/NRCan/GSC-Field-Application/wiki)
+[Back to the Wiki Page](https://github.com/NRCan/GSC-Field-Application/wiki)
 
 -----------------------
 # Installation
@@ -33,7 +33,7 @@
 
 `Powershell.exe -executionpolicy remotesigned -File "Install.ps1" `
 
-[Retour à la page d'accueil](https://github.com/NRCan/GSC-Field-Application/wiki)
+[Retour à la page Wiki](https://github.com/NRCan/GSC-Field-Application/wiki)
 
 ## Python default installation x86 vs x64
 
@@ -45,7 +45,7 @@ This bug can be easily fixed by installing this version of Python: https://www.p
 
 Make sure to select an install path other than the arcgis64x10.6 folder which the installer defaults and make sure to check the option to add python to Path exe.
 
-[Back to Home Page](https://github.com/NRCan/GSC-Field-Application/wiki)
+[Back to the Wiki Page](https://github.com/NRCan/GSC-Field-Application/wiki)
 
 -----------------------
 ## Installation par défaut de Python x86 vs x64
@@ -58,4 +58,4 @@ Ce bogue peut être facilement corrigé en installant cette version de Python : 
 
 Assurez-vous de sélectionner un chemin d'installation autre que le dossier arcgis64x10.6 que l'installateur propose par défaut et assurez-vous de cocher l'option pour ajouter python à Path exe.
 
-[Retour à la page d'accueil](https://github.com/NRCan/GSC-Field-Application/wiki)
+[Retour à la page Wiki](https://github.com/NRCan/GSC-Field-Application/wiki)
