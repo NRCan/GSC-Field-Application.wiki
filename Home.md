@@ -11,8 +11,6 @@
 * [Creating a Tile Package (TPK)](https://github.com/NRCan/GSC-Field-Application/blob/master/Documents/GSC%20FIELD%20APP%20CREATING%20A%20TPK.pdf)
 * [Field Database Schema Diagram](https://github.com/NRCan/GSC-Field-Application/blob/master/Documents/GSC%20FIELD%20APP%20SPATIALITE%20SCHEMA.pdf)
 
-
-
 ## Videos
 
 * [How to Install the GSC Field App](https://youtu.be/Q50Q--ENXvw)
@@ -29,6 +27,9 @@
 * [Fieldlog v. 3.0: user's guide and reference](https://geoscan.nrcan.gc.ca/starweb/geoscan/servlet.starweb?path=geoscan/shorte.web&search1=R=212056)
 * [FieldLog: field data management software for field geologists](https://geoscan.nrcan.gc.ca/starweb/geoscan/servlet.starweb?path=geoscan/shorte.web&search1=R=212245)
 
+## Good reads
+
+* [Cyberinfrastructure for collecting and integrating geology field data: Community priorities and research agenda](https://pubs.geoscienceworld.org/gsa/books/book/2377/chapter/134799190/Cyberinfrastructure-for-collecting-and-integrating)
 -----------------------
 <img align="right" src="https://science.gc.ca/eic/site/063.nsf/vwimages/175_78.jpg/$file/175_78.jpg" width="100" height="100">
 
@@ -58,3 +59,7 @@
 * [Concept du FieldLog de la CGC: ontologie du logiciel d'aide à la cartographie sur le terrain](https://geoscan.nrcan.gc.ca/starweb/geoscan/servlet.starweb?path=geoscan/shorte.web&search1=R=209183)
 * [Fieldlog v. 3.0: guide de l'usager et références](https://geoscan.nrcan.gc.ca/starweb/geoscan/servlet.starweb?path=geoscan/shorte.web&search1=R=212056)
 * [FieldLog: Logiciel de gestion de données terrain pour géologues](https://geoscan.nrcan.gc.ca/starweb/geoscan/servlet.starweb?path=geoscan/shorte.web&search1=R=212245)
+
+## Idées lecture
+
+* [Cyberinfrastructure for collecting and integrating geology field data: Community priorities and research agenda](https://pubs.geoscienceworld.org/gsa/books/book/2377/chapter/134799190/Cyberinfrastructure-for-collecting-and-integrating)
