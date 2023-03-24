@@ -1,4 +1,3 @@
-<img align="right" src="https://science.gc.ca/eic/site/063.nsf/vwimages/175_78.jpg/$file/175_78.jpg" width="100" height="100">
 
 # Welcome to the GSC Field Application wiki
 
@@ -31,7 +30,6 @@
 
 * [Cyberinfrastructure for collecting and integrating geology field data: Community priorities and research agenda](https://pubs.geoscienceworld.org/gsa/books/book/2377/chapter/134799190/Cyberinfrastructure-for-collecting-and-integrating)
 -----------------------
-<img align="right" src="https://science.gc.ca/eic/site/063.nsf/vwimages/175_78.jpg/$file/175_78.jpg" width="100" height="100">
 
 # Bienvenue sur le wiki pour la prise de notes sur le terrain de la CGC
 
