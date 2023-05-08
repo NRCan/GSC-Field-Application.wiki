@@ -7,7 +7,8 @@
 
 * [GSC Field App Users Guide](https://github.com/NRCan/GSC-Field-Application/blob/master/Documents/GSC%20FIELD%20APP%20GUIDE.pdf)
 * [Installing the GSC Field App](https://github.com/NRCan/GSC-Field-Application/blob/master/Documents/GSC%20FIELD%20APP%20INSTALLATION.pdf)
-* [Creating a Tile Package (TPK)](https://github.com/NRCan/GSC-Field-Application/blob/master/Documents/GSC%20FIELD%20APP%20CREATING%20A%20TPK%20v2.3.7.pdf)
+* [Creating a Tile Package (TPK)](https://github.com/NRCan/GSC-Field-Application/blob/master/Documents/GSC%20FIELD%20APP%20CREATING%20A%20TPK%202.3.7.pdf)
+
 * [Field Database Schema Diagram](https://github.com/NRCan/GSC-Field-Application/blob/master/Documents/GSC%20FIELD%20APP%20SPATIALITE%20SCHEMA.pdf)
 
 ## Videos
