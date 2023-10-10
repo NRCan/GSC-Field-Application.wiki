@@ -33,6 +33,11 @@
 ## SURVEY TEST SECTION
 
 <iframe src="https://docs.google.com/forms/d/e/1FAIpQLScS_eYOa3P2tQKgfOQDocs07SEsMMVDIilL4MW9BMfeoQp51Q/viewform?embedded=true" width="640" height="1921" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
+
+## SURVEY TEST SECTION 2
+
+https://forms.gle/W8BozggbNk5EMzVT9
+
 -----------------------
 
 # Bienvenue sur le wiki pour la prise de notes sur le terrain de la CGC
