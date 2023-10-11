@@ -30,11 +30,7 @@
 
 * [Cyberinfrastructure for collecting and integrating geology field data: Community priorities and research agenda](https://pubs.geoscienceworld.org/gsa/books/book/2377/chapter/134799190/Cyberinfrastructure-for-collecting-and-integrating)
 
-## SURVEY TEST SECTION
-
-<iframe src="https://docs.google.com/forms/d/e/1FAIpQLScS_eYOa3P2tQKgfOQDocs07SEsMMVDIilL4MW9BMfeoQp51Q/viewform?embedded=true" width="640" height="1921" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
-
-## SURVEY TEST SECTION 2
+## 2023 SURVEY
 
 https://forms.gle/W8BozggbNk5EMzVT9
 
@@ -70,3 +66,7 @@ https://forms.gle/W8BozggbNk5EMzVT9
 ## Idées lecture
 
 * [Cyberinfrastructure for collecting and integrating geology field data: Community priorities and research agenda](https://pubs.geoscienceworld.org/gsa/books/book/2377/chapter/134799190/Cyberinfrastructure-for-collecting-and-integrating)
+
+## Enquête 2023
+
+https://forms.gle/W8BozggbNk5EMzVT9
