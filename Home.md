@@ -30,10 +30,6 @@
 
 * [Cyberinfrastructure for collecting and integrating geology field data: Community priorities and research agenda](https://pubs.geoscienceworld.org/gsa/books/book/2377/chapter/134799190/Cyberinfrastructure-for-collecting-and-integrating)
 
-## 2023 SURVEY
-
-https://forms.gle/W8BozggbNk5EMzVT9
-
 -----------------------
 
 # Bienvenue sur le wiki pour la prise de notes sur le terrain de la CGC
@@ -66,7 +62,3 @@ https://forms.gle/W8BozggbNk5EMzVT9
 ## Idées lecture
 
 * [Cyberinfrastructure for collecting and integrating geology field data: Community priorities and research agenda](https://pubs.geoscienceworld.org/gsa/books/book/2377/chapter/134799190/Cyberinfrastructure-for-collecting-and-integrating)
-
-## Enquête 2023
-
-https://forms.gle/W8BozggbNk5EMzVT9
