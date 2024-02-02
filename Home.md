@@ -15,7 +15,7 @@
 * [How to Install the GSC Field App](https://youtu.be/Q50Q--ENXvw)
 * [Quickstart Guide to the GSC Field App](https://youtu.be/UCRAa4tPtqs)
 * [Top Ten Features in the GSC Field App](https://youtu.be/Q-L2iQuTulk)
-* [Converting Map Data To MBTiles in QGIS - Useful as a background layer in the GSC Field App](https://youtu.be/XclkaPmKqro)
+* [Converting Map Data To MBTiles in QGIS - Useful as a background layer in the GSC Field App](https://youtu.be/HdFm3wujc58)
 
 ### [Troubleshooting Guide](https://github.com/NRCan/GSC-Field-Application/wiki/Troubleshooting-Guide)
 
@@ -23,7 +23,7 @@
 #### The links below refer to previous applications used by the GSC for field data collection.
 
 * [GanFeld user guide: a map-based field data capture system for geologists](https://geoscan.nrcan.gc.ca/starweb/geoscan/servlet.starweb?path=geoscan/shorte.web&search1=R=226214)
-* [The design of GSC FieldLog: ontology-based software for computer aided geological field mapping](https://geoscan.nrcan.gc.ca/starweb/geoscan/servlet.starweb?path=geoscan/shorte.web&search1=R=209183)
+* [The design of GSC FieldLog: ontology-based software for computer-aided geological field mapping](https://geoscan.nrcan.gc.ca/starweb/geoscan/servlet.starweb?path=geoscan/shorte.web&search1=R=209183)
 * [Fieldlog v. 3.0: user's guide and reference](https://geoscan.nrcan.gc.ca/starweb/geoscan/servlet.starweb?path=geoscan/shorte.web&search1=R=212056)
 * [FieldLog: field data management software for field geologists](https://geoscan.nrcan.gc.ca/starweb/geoscan/servlet.starweb?path=geoscan/shorte.web&search1=R=212245)
 
@@ -49,7 +49,7 @@
 * [Comment installer l'application](https://youtu.be/Q50Q--ENXvw)
 * [Introduction à l’utilisation de GSC Field App](https://youtu.be/UCRAa4tPtqs)
 * [10 raisons d'utiliser l'application](https://youtu.be/Q-L2iQuTulk)
-* [Conversion des données cartographiques en MBTiles dans QGIS - Utile comme couche d'arrière-plan dans l'application de terrain du SGC](https://youtu.be/XclkaPmKqro)
+* [Conversion des données cartographiques en MBTiles dans QGIS - Utile comme couche d'arrière-plan dans l'application de terrain du SGC](https://youtu.be/HdFm3wujc58)
 
 ### [Guide de dépannage](https://github.com/NRCan/GSC-Field-Application/wiki/Troubleshooting-Guide)
 
