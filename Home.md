@@ -15,6 +15,7 @@
 * [How to Install the GSC Field App](https://youtu.be/Q50Q--ENXvw)
 * [Quickstart Guide to the GSC Field App](https://youtu.be/UCRAa4tPtqs)
 * [Top Ten Features in the GSC Field App](https://youtu.be/Q-L2iQuTulk)
+* [Converting Map Data To MBTiles in QGIS - Useful as a background layer in the GSC Field App](https://youtu.be/XclkaPmKqro)
 
 ### [Troubleshooting Guide](https://github.com/NRCan/GSC-Field-Application/wiki/Troubleshooting-Guide)
 
@@ -48,6 +49,7 @@
 * [Comment installer l'application](https://youtu.be/Q50Q--ENXvw)
 * [Introduction à l’utilisation de GSC Field App](https://youtu.be/UCRAa4tPtqs)
 * [10 raisons d'utiliser l'application](https://youtu.be/Q-L2iQuTulk)
+* [Conversion des données cartographiques en MBTiles dans QGIS - Utile comme couche d'arrière-plan dans l'application de terrain du SGC](https://youtu.be/XclkaPmKqro)
 
 ### [Guide de dépannage](https://github.com/NRCan/GSC-Field-Application/wiki/Troubleshooting-Guide)
 
