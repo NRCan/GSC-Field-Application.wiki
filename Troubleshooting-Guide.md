@@ -59,3 +59,23 @@ Ce bogue peut être facilement corrigé en installant cette version de Python : 
 Assurez-vous de sélectionner un chemin d'installation autre que le dossier arcgis64x10.6 que l'installateur propose par défaut et assurez-vous de cocher l'option pour ajouter python à Path exe.
 
 [Retour à la page Wiki](https://github.com/NRCan/GSC-Field-Application/wiki)
+
+# Google data not being added to TPK files in ArcGIS Pro
+
+## User reported that Google map data is not being added to the Table of Contents in ArcGIS Pro or the TPK files
+
+### Solution
+
+This feature requires an ESRI organizational account. Please get in touch with Bruno Avard to get an ESRI organizational account.
+
+# Les données Google ne sont pas ajoutées aux fichiers TPK dans ArcGIS Pro
+
+## L'utilisateur a signalé que les données cartographiques de Google ne sont pas ajoutées à la table des matières dans ArcGIS Pro ou dans les fichiers TPK.
+
+### Solution
+
+Cette fonctionnalité nécessite un compte organisationnel ESRI. Veuillez contacter Bruno Avard pour obtenir un compte organisationnel ESRI.
+
+[Back to the Wiki Page](https://github.com/NRCan/GSC-Field-Application/wiki)
+
+-----------------------
