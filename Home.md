@@ -22,12 +22,6 @@
 ## History
 #### The links below refer to previous applications used by the GSC for field data collection.
 
-##### GSC Field App - Version 2 (Universal Windows Platform, Windows 10 >)
-[Release](https://github.com/NRCan/GSC-Field-Application/releases/tag/2.4)
-
-##### GSC Field App - Version 1 (Universal Windows Platform, Windows 8)
-[Release](https://github.com/NRCan/GSC-Field-Application/releases/tag/1.0)
-
 ##### Ganfeld (Arc Pad with Windows CE)
 * [GanFeld user guide: a map-based field data capture system for geologists](https://geoscan.nrcan.gc.ca/starweb/geoscan/servlet.starweb?path=geoscan/shorte.web&search1=R=226214)
 
@@ -65,7 +59,10 @@
 ## Histoire
 #### Les liens ci-dessous réfèrent aux anciens systèmes utilisés par la Commission géologique du Canada pour récolter les données sur le terrain. 
 
+##### Ganfeld (Arc Pad avec Windows CE)
 * [GanFeld guide de l'usager: un système de collecte de donnée cartographique pour géologue](https://geoscan.nrcan.gc.ca/starweb/geoscan/servlet.starweb?path=geoscan/shorte.web&search1=R=226214)
+
+##### FieldLog (Autocad avec Apple Newton)
 * [Concept du FieldLog de la CGC: ontologie du logiciel d'aide à la cartographie sur le terrain](https://geoscan.nrcan.gc.ca/starweb/geoscan/servlet.starweb?path=geoscan/shorte.web&search1=R=209183)
 * [Fieldlog v. 3.0: guide de l'usager et références](https://geoscan.nrcan.gc.ca/starweb/geoscan/servlet.starweb?path=geoscan/shorte.web&search1=R=212056)
 * [FieldLog: Logiciel de gestion de données terrain pour géologues](https://geoscan.nrcan.gc.ca/starweb/geoscan/servlet.starweb?path=geoscan/shorte.web&search1=R=212245)
