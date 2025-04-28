@@ -22,12 +22,16 @@
 ## History
 #### The links below refer to previous applications used by the GSC for field data collection.
 
-##### GSC Field App - Version 2 (Universal Windows Platform UWP)
+##### GSC Field App - Version 2 (Universal Windows Platform, Windows 10 >)
+[Release](https://github.com/NRCan/GSC-Field-Application/releases/tag/2.4)
+
+##### GSC Field App - Version 1 (Universal Windows Platform, Windows 8)
+[Release](https://github.com/NRCan/GSC-Field-Application/releases/tag/1.0)
 
 ##### Ganfeld (Arc Pad with Windows CE)
 * [GanFeld user guide: a map-based field data capture system for geologists](https://geoscan.nrcan.gc.ca/starweb/geoscan/servlet.starweb?path=geoscan/shorte.web&search1=R=226214)
 
-##### FieldLog (HP Palm)
+##### FieldLog (Autocad with Apple Newton)
 * [The design of GSC FieldLog: ontology-based software for computer-aided geological field mapping](https://geoscan.nrcan.gc.ca/starweb/geoscan/servlet.starweb?path=geoscan/shorte.web&search1=R=209183)
 * [Fieldlog v. 3.0: user's guide and reference](https://geoscan.nrcan.gc.ca/starweb/geoscan/servlet.starweb?path=geoscan/shorte.web&search1=R=212056)
 * [FieldLog: field data management software for field geologists](https://geoscan.nrcan.gc.ca/starweb/geoscan/servlet.starweb?path=geoscan/shorte.web&search1=R=212245)
