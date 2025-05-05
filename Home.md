@@ -20,14 +20,13 @@ More [information about](https://github.com/NRCan/GSC-Field-Application/wiki/Tro
 
 ## History and Publications
 
-[GSC Field Application Data Model](https://doi.org/10.4095/pjucp83rbn)
+### GSC Field Application Data Model
+* [Publication and more details regarding the data model used.](https://doi.org/10.4095/pjucp83rbn)
 
-#### The links below refer to previous applications used by the GSC for field data collection.
-
-##### Ganfeld (Arc Pad with Windows CE)
+### Ganfeld (Arc Pad with Windows CE)
 * [GanFeld user guide: a map-based field data capture system for geologists](https://geoscan.nrcan.gc.ca/starweb/geoscan/servlet.starweb?path=geoscan/shorte.web&search1=R=226214)
 
-##### FieldLog (Autocad with Apple Newton)
+### FieldLog (Autocad with Apple Newton)
 * [The design of GSC FieldLog: ontology-based software for computer-aided geological field mapping](https://geoscan.nrcan.gc.ca/starweb/geoscan/servlet.starweb?path=geoscan/shorte.web&search1=R=209183)
 * [Fieldlog v. 3.0: user's guide and reference](https://geoscan.nrcan.gc.ca/starweb/geoscan/servlet.starweb?path=geoscan/shorte.web&search1=R=212056)
 * [FieldLog: field data management software for field geologists](https://geoscan.nrcan.gc.ca/starweb/geoscan/servlet.starweb?path=geoscan/shorte.web&search1=R=212245)
@@ -57,14 +56,14 @@ Plus d'[information](https://github.com/NRCan/GSC-Field-Application/wiki/Trouble
 
 
 ## Histoire et publications
-[Modèle de données de l'application de prise de notes sur le terrain de la CGC](https://doi.org/10.4095/pjucp83rbn)
 
-#### Les liens ci-dessous réfèrent aux anciens systèmes utilisés par la Commission géologique du Canada pour récolter les données sur le terrain. 
+### GSC Field Application
+* [Modèle de données de l'application de prise de notes sur le terrain de la CGC](https://doi.org/10.4095/pjucp83rbn)
 
-##### Ganfeld (Arc Pad avec Windows CE)
+### Ganfeld (Arc Pad avec Windows CE)
 * [GanFeld guide de l'usager: un système de collecte de donnée cartographique pour géologue](https://geoscan.nrcan.gc.ca/starweb/geoscan/servlet.starweb?path=geoscan/shorte.web&search1=R=226214)
 
-##### FieldLog (Autocad avec Apple Newton)
+### FieldLog (Autocad avec Apple Newton)
 * [Concept du FieldLog de la CGC: ontologie du logiciel d'aide à la cartographie sur le terrain](https://geoscan.nrcan.gc.ca/starweb/geoscan/servlet.starweb?path=geoscan/shorte.web&search1=R=209183)
 * [Fieldlog v. 3.0: guide de l'usager et références](https://geoscan.nrcan.gc.ca/starweb/geoscan/servlet.starweb?path=geoscan/shorte.web&search1=R=212056)
 * [FieldLog: Logiciel de gestion de données terrain pour géologues](https://geoscan.nrcan.gc.ca/starweb/geoscan/servlet.starweb?path=geoscan/shorte.web&search1=R=212245)
