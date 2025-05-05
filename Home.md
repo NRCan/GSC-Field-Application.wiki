@@ -6,7 +6,8 @@
 ## Documentation 
 
 * [GSC Field App Users Guide](https://github.com/NRCan/GSC-Field-Application/blob/master/Documents/GSC%20FIELD%20APP%20GUIDE.pdf)
-* [Field Database Schema Diagram](https://github.com/NRCan/GSC-Field-Application/blob/master/Documents/GSC%20FIELD%20APP%20DATABASE%20SCHEMA.pdf)
+* [Field Conceptual Database Schema](https://github.com/NRCan/GSC-Field-Application/blob/main/Documents/GSC%20Field%20App%20Data%20Model%20Concept.pdf)
+* [Field Database Schema Diagram](https://github.com/NRCan/GSC-Field-Application/blob/main/Documents/GSC%20Field%20App%20Data%20Model.pdf)
 
 ## Videos
 
@@ -41,7 +42,8 @@
 ## Documentation 
 
 * [Guide de l'usager de l'application](https://github.com/NRCan/GSC-Field-Application/blob/master/Documents/GSC%20FIELD%20APP%20GUIDE.pdf)
-* [Diagramme du schéma de base de données](https://github.com/NRCan/GSC-Field-Application/blob/master/Documents/GSC%20FIELD%20APP%20DATABASE%20SCHEMA.pdf)
+* [Schéma conceptuel de base de données](https://github.com/NRCan/GSC-Field-Application/blob/main/Documents/GSC%20Field%20App%20Data%20Model%20Concept.pdf)
+* [Diagramme du schéma de base de données](https://github.com/NRCan/GSC-Field-Application/blob/main/Documents/GSC%20Field%20App%20Data%20Model.pdf)
 
 ## Vidéos
 
