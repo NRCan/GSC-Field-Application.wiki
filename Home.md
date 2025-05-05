@@ -6,20 +6,18 @@
 ## Documentation 
 
 * [GSC Field App Users Guide](https://github.com/NRCan/GSC-Field-Application/blob/master/Documents/GSC%20FIELD%20APP%20GUIDE.pdf)
-* [Installing the GSC Field App](https://github.com/NRCan/GSC-Field-Application/blob/master/Documents/GSC%20FIELD%20APP%20INSTALLATION.pdf)
-* [Creating a Tile Package (TPK)](https://github.com/NRCan/GSC-Field-Application/blob/master/Documents/GSC%20FIELD%20APP%20CREATING%20A%20TPK.pdf)
 * [Field Database Schema Diagram](https://github.com/NRCan/GSC-Field-Application/blob/master/Documents/GSC%20FIELD%20APP%20DATABASE%20SCHEMA.pdf)
 
 ## Videos
 
-* [How to Install the GSC Field App](https://youtu.be/Q50Q--ENXvw)
-* [Quickstart Guide to the GSC Field App](https://youtu.be/UCRAa4tPtqs)
-* [Top Ten Features in the GSC Field App](https://youtu.be/Q-L2iQuTulk)
 * [Converting Map Data To MBTiles in QGIS - Useful as a background layer in the GSC Field App](https://youtu.be/HdFm3wujc58)
 
 ### [Troubleshooting Guide](https://github.com/NRCan/GSC-Field-Application/wiki/Troubleshooting-Guide)
 
-## History
+## History and Publications
+
+[GSC Field Application Data Model](https://doi.org/10.4095/pjucp83rbn)
+
 #### The links below refer to previous applications used by the GSC for field data collection.
 
 ##### Ganfeld (Arc Pad with Windows CE)
@@ -43,20 +41,17 @@
 ## Documentation 
 
 * [Guide de l'usager de l'application](https://github.com/NRCan/GSC-Field-Application/blob/master/Documents/GSC%20FIELD%20APP%20GUIDE.pdf)
-* [Comment installer l'application](https://github.com/NRCan/GSC-Field-Application/blob/master/Documents/GSC%20FIELD%20APP%20INSTALLATION.pdf)
-* [Création de Tile Layer Package (.tpk)](https://github.com/NRCan/GSC-Field-Application/blob/master/Documents/GSC%20FIELD%20APP%20CREATING%20A%20TPK.pdf)
 * [Diagramme du schéma de base de données](https://github.com/NRCan/GSC-Field-Application/blob/master/Documents/GSC%20FIELD%20APP%20DATABASE%20SCHEMA.pdf)
 
 ## Vidéos
 
-* [Comment installer l'application](https://youtu.be/Q50Q--ENXvw)
-* [Introduction à l’utilisation de GSC Field App](https://youtu.be/UCRAa4tPtqs)
-* [10 raisons d'utiliser l'application](https://youtu.be/Q-L2iQuTulk)
 * [Conversion des données cartographiques en MBTiles dans QGIS - Utile comme couche d'arrière-plan dans l'application de terrain du SGC](https://youtu.be/HdFm3wujc58)
 
 ### [Guide de dépannage](https://github.com/NRCan/GSC-Field-Application/wiki/Troubleshooting-Guide)
 
-## Histoire
+## Histoire et publications
+[Modèle de données de l'application de prise de notes sur le terrain de la CGC](https://doi.org/10.4095/pjucp83rbn)
+
 #### Les liens ci-dessous réfèrent aux anciens systèmes utilisés par la Commission géologique du Canada pour récolter les données sur le terrain. 
 
 ##### Ganfeld (Arc Pad avec Windows CE)
