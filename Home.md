@@ -13,7 +13,7 @@
 
 * [Converting Map Data To MBTiles in QGIS - Useful as a background layer in the GSC Field App](https://youtu.be/HdFm3wujc58)
 
-### Troubleshooting Guide
+## Troubleshooting Guide
 
 More [information about](https://github.com/NRCan/GSC-Field-Application/wiki/Troubleshooting-Guide) troubleshooting the application
 
@@ -52,7 +52,7 @@ More [information about](https://github.com/NRCan/GSC-Field-Application/wiki/Tro
 
 * [Conversion des données cartographiques en MBTiles dans QGIS - Utile comme couche d'arrière-plan dans l'application de terrain du SGC](https://youtu.be/HdFm3wujc58)
 
-### Guide de dépannage
+## Guide de dépannage
 Plus d'[information](https://github.com/NRCan/GSC-Field-Application/wiki/Troubleshooting-Guide) concernant le dépannage de l'application.
 
 
