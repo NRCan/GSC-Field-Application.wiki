@@ -63,3 +63,5 @@
 16.	Tap to add a new layer.
 17.	Tap to see a list of all loaded layers and more options.
 18.	Tap to turn on/off gps.
+
+<img width="400" height="895" alt="2026-02-20 09_13_24-Android Emulator - pixel_5_-_api_33_5554" src="https://github.com/user-attachments/assets/71fc91fb-4501-42c3-bfd3-3b6ae28a9e10" />
