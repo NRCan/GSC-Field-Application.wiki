@@ -1,7 +1,6 @@
 # Installing on Windows / Installation sur Windows
-<img width="50%" alt="Installing on Windows" src="https://github.com/user-attachments/assets/495e394a-a7d7-4f47-a09c-b0c9f33cee72" />
 
-<img alt="Installing on Windows" src="https://github.com/user-attachments/assets/18264407-75bf-44cf-a89c-ac40cb5a3f93" />
+<img width="50%" alt="Installing on Windows" src="https://github.com/user-attachments/assets/495e394a-a7d7-4f47-a09c-b0c9f33cee72" />
 
 1.	Download the latest Windows version from [https://github.com/NRCan/GSC-Field-Application/releases](https://can01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fgithub.com%2FNRCan%2FGSC-Field-Application%2Freleases&data=05%7C02%7Crobert.cocking%40NRCan-RNCan.gc.ca%7C01deaa1980da40b5635008de995f0624%7C05c95b3390ca49d5b644288b930b912b%7C0%7C0%7C639116830553778142%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=%2BOJtTe228B4RfJvFGC%2BwfxIJH1AKTUoCWropKIcEAho%3D&reserved=0). 
 2.	Expand the Assets section near the bottom of the page
@@ -11,14 +10,14 @@
 
 # Installing on Android / Installation sur Android
 
-<img alt="Installing on Android" src="https://github.com/user-attachments/assets/18264407-75bf-44cf-a89c-ac40cb5a3f93" />
+<img width="50%" alt="Installing on Windows" src="https://github.com/user-attachments/assets/495e394a-a7d7-4f47-a09c-b0c9f33cee72" />
 
 1.	Download the latest Android version from [https://github.com/NRCan/GSC-Field-Application/releases](https://can01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fgithub.com%2FNRCan%2FGSC-Field-Application%2Freleases&data=05%7C02%7Crobert.cocking%40NRCan-RNCan.gc.ca%7C01deaa1980da40b5635008de995f0624%7C05c95b3390ca49d5b644288b930b912b%7C0%7C0%7C639116830553778142%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=%2BOJtTe228B4RfJvFGC%2BwfxIJH1AKTUoCWropKIcEAho%3D&reserved=0). 
 2.	Expand the Assets section near the bottom of the page.
 3.	Copy the .apk file to your Android device (probably using a USB cable or drive)
 4.	On your Android device, run the .apk file to install the GSC Field App
 
-NOTE: Some Samsung phones experience the Ruler button not being fully visible. Correct the issue with this fix:
+<span style="color:red;">NOTE: Some Samsung phones experience the Ruler button not being fully visible. Correct the issue with this fix: </span>
 1.	Open Settings.
 2.	Navigate to Display > Screen Zoom.
 3.	Set the slider to the lowest value possible.
