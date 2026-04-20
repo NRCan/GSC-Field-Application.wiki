@@ -14,7 +14,7 @@
 
 <details>
 <summary>Field books / Carnets de terrain</summary>
-<img width="511" height="521" alt="FieldBookPage" src="https://github.com/user-attachments/assets/55d43e50-90df-4aa6-b882-07f80c6e927f" />
+<img width="511" height="511" alt="FieldBookPage" src="https://github.com/user-attachments/assets/55d43e50-90df-4aa6-b882-07f80c6e927f" />
 
 1.	The currently selected field book.
 2.	Another field book.
