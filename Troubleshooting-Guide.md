@@ -1,8 +1,20 @@
-# Installation
+# Version 3
 
-## User reported a lack of "Run with Powershell" when right-clicking on the .ps1 file
+## Installation - Android
 
-### Solution
+Make sure to enable Chrome or Android files app the rights to install third party package, else the installation from the .apk file won't be launched.
+
+## Installation - Android
+
+Veuillez-vous assurer de donner les droits d'installer des applications tiers à Chrome ou l'application Fichiers d'Android afin de compléter l'installation correctement.
+
+# Version 2
+
+## Installation
+
+### User reported a lack of "Run with Powershell" when right-clicking on the .ps1 file
+
+#### Solution
 
 1. Start a command prompt window by clicking on the Windows Start button and typing 'cmd'.
 
@@ -17,11 +29,11 @@
 [Back to the Wiki Page](https://github.com/NRCan/GSC-Field-Application/wiki)
 
 -----------------------
-# Installation
+## Installation
 
-## Certain usager on rapporté l'option manquante "Run with Powershell" lors d'un clique de droit avec la souris sur le fichier .ps1.
+### Certain usager on rapporté l'option manquante "Run with Powershell" lors d'un clique de droit avec la souris sur le fichier .ps1.
 
-### Procédure
+#### Procédure
 
 1. Démarrer une invite de commande en appuyant sur le bouton démarré de Windows et taper "cmd".
 
@@ -35,11 +47,11 @@
 
 [Retour à la page Wiki](https://github.com/NRCan/GSC-Field-Application/wiki)
 
-## Python default installation x86 vs x64
+### Python default installation x86 vs x64
 
 For some new desktops or laptops that comes already comes with ArcGIS 10.6, the default python version is the 64 bits version. This breaks the spatialite extension dll that the scripts use to get some features and spatial queries. The current dll stored in extended libraries is made for a 32 bits system, from the time when everyone was working with ArcGIs 10.2.
 
-### SOLUTION:
+#### SOLUTION:
 
 This bug can be easily fixed by installing this version of Python: https://www.python.org/ftp/python/2.7.14/python-2.7.14.msi
 
@@ -48,11 +60,11 @@ Make sure to select an install path other than the arcgis64x10.6 folder which th
 [Back to the Wiki Page](https://github.com/NRCan/GSC-Field-Application/wiki)
 
 -----------------------
-## Installation par défaut de Python x86 vs x64
+### Installation par défaut de Python x86 vs x64
 
 Pour certains nouveaux ordinateurs de bureau ou portables qui sont déjà livrés avec ArcGIS 10.6, la version par défaut de Python est la version 64 bits. Cela casse la dll d'extension spatialite que les scripts utilisent pour obtenir certaines fonctionnalités et requêtes spatiales. La dll actuelle stockée dans les bibliothèques étendues est faite pour un système 32 bits, de l'époque où tout le monde travaillait avec ArcGIs 10.2.
 
-### SOLUTION :
+#### SOLUTION :
 
 Ce bogue peut être facilement corrigé en installant cette version de Python : https://www.python.org/ftp/python/2.7.14/python-2.7.14.msi.
 
@@ -60,19 +72,19 @@ Assurez-vous de sélectionner un chemin d'installation autre que le dossier arcg
 
 [Retour à la page Wiki](https://github.com/NRCan/GSC-Field-Application/wiki)
 
-# Google data not being added to TPK files in ArcGIS Pro
+## Google data not being added to TPK files in ArcGIS Pro
 
-## User reported that Google map data is not being added to the Table of Contents in ArcGIS Pro or the TPK files
+### User reported that Google map data is not being added to the Table of Contents in ArcGIS Pro or the TPK files
 
-### Solution
+#### Solution
 
 This feature requires an ESRI organizational account. Please get in touch with Bruno Avard to get an ESRI organizational account.
 
-# Les données Google ne sont pas ajoutées aux fichiers TPK dans ArcGIS Pro
+## Les données Google ne sont pas ajoutées aux fichiers TPK dans ArcGIS Pro
 
-## L'utilisateur a signalé que les données cartographiques de Google ne sont pas ajoutées à la table des matières dans ArcGIS Pro ou dans les fichiers TPK.
+### L'utilisateur a signalé que les données cartographiques de Google ne sont pas ajoutées à la table des matières dans ArcGIS Pro ou dans les fichiers TPK.
 
-### Solution
+#### Solution
 
 Cette fonctionnalité nécessite un compte organisationnel ESRI. Veuillez contacter Bruno Avard pour obtenir un compte organisationnel ESRI.
 
