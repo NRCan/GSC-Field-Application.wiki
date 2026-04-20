@@ -247,5 +247,14 @@ The About page lists the App version and Database version, the main developers a
 
 # Mineralization-Alteration Notes / Notes sur la Minéralization-Alteration
 
-<img width="50%" alt="Mineralization-Alteration Notes" src="https://github.com/user-attachments/assets/93f78abe-f0cf-4593-b15d-719849565c88" />
+<img width="50%" alt="Mineralization-Alteration Notes" src="https://github.com/user-attachments/assets/701cabfc-72de-49a3-948f-5206323444a6" />
+
+1.	Main Menu
+2.	Mineralization/Alteration record
+3.	Mineralization/Alteration Name
+4.	Tap to navigate to parent record
+5.	Tap to add a new mineral
+6.	Delete this record
+7.	Save any edits made to this record
+8.	Copy this record
 
