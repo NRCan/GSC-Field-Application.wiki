@@ -17,7 +17,7 @@
 3.	Copy the .apk file to your Android device (probably using a USB cable or drive)
 4.	On your Android device, run the .apk file to install the GSC Field App
 
-<span style="color:red;">NOTE: Some Samsung phones experience the Ruler button not being fully visible. Correct the issue with this fix: </span>
+NOTE: Some Samsung phones experience the Ruler button not being fully visible. Correct the issue with this fix: 
 1.	Open Settings.
 2.	Navigate to Display > Screen Zoom.
 3.	Set the slider to the lowest value possible.
