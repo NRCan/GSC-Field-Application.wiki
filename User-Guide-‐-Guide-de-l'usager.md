@@ -64,4 +64,13 @@
 17.	Tap to see a list of all loaded layers and more options.
 18.	Tap to turn on/off gps.
 
-<img alt="2026-02-20 09_13_24-Android Emulator - pixel_5_-_api_33_5554" src="https://github.com/user-attachments/assets/71fc91fb-4501-42c3-bfd3-3b6ae28a9e10" />
+# Export field notes / exporter des notes de terrain
+
+<img alt="ExportFieldNotes" src="https://github.com/user-attachments/assets/4ed756bc-535f-4974-bbac-238923c29e76" />
+
+1.	Tap here to export the field notes collected by the field device (as a geopackage)
+2.	Enter in the name of the backup file (.gpkg)
+3.	Tap the save button
+
+
+
