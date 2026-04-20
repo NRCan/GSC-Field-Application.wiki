@@ -147,12 +147,11 @@ Additionally, you can customize a sample name, open the internal camera by defau
 
 The About page lists the App version and Database version, the main developers and, more importantly, provides links to help (if the user is connected to the Internet).
 
-<img width="40%" alt="About" src="https://github.com/user-attachments/assets/f24b1b1e-4ee2-498a-87f9-f4b4e173868a" />
-
+<img width="50%" alt="About" src="https://github.com/user-attachments/assets/f24b1b1e-4ee2-498a-87f9-f4b4e173868a" />
 
 # Station Notes / Notes de Station 
 
-<img width="40%" alt="image" src="https://github.com/user-attachments/assets/e7838a26-6c32-4b60-915f-82f359eb4f72" />
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/e7838a26-6c32-4b60-915f-82f359eb4f72" />
 
 1.	Main Menu
 2.	Station record
