@@ -6,13 +6,17 @@
 2.	Expand the Assets section near the bottom of the page
 3.	Download the Windows version to your PC, tablet or phone device.
 4.	Extract the zip file contents and navigate to that location.
-5.	Run GSCFieldApp_3.1.0.0_x64.msix (or equivalent) to install the GSC Field App. Alternatively, you can choose to run Install.ps1 with Powershell.![alt](url)
+5.	Run GSCFieldApp_3.1.0.0_x64.msix (or equivalent) to install the GSC Field App. Alternatively, you can choose to run Install.ps1 with Powershell.
+
+# Installing on Android / Installation sur Android
+
+<img alt="Installing on Android" src="https://github.com/user-attachments/assets/18264407-75bf-44cf-a89c-ac40cb5a3f93" />
 
 # Main menu / Menu Principal
 <img alt="MainMenu" src="https://github.com/user-attachments/assets/18264407-75bf-44cf-a89c-ac40cb5a3f93" />
 
 1.	Field Books – Use Field Books to organize separate projects.
-2.	Field Notes – the detailed area where individual stored records on Stations, Photographs, Samples, etc. can be examined and revised.
+2.	Field Notes – the detailed area where individually stored records on Stations, Photographs, Samples, etc. can be examined and revised.
 3.	Map – the map of the research area with all of the data plotted.
 4.	Export Field Notes – allows the user to create a full backup of the current field book.
 5.	Export Photos – allows the user to create a backup of the photos from the current field book.
