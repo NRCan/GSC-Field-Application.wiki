@@ -1,4 +1,5 @@
 # Installing on Windows / Installation sur Windows
+<img width="50%" alt="Installing on Windows" src="https://github.com/user-attachments/assets/495e394a-a7d7-4f47-a09c-b0c9f33cee72" />
 
 <img alt="Installing on Windows" src="https://github.com/user-attachments/assets/18264407-75bf-44cf-a89c-ac40cb5a3f93" />
 
