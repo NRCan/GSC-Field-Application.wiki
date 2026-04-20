@@ -23,7 +23,8 @@
 8.	Update selected field book to current application version: updates the selected field book to any changes in the database structure (requires a new XML structure file).
 
 # Field notes / notes de terrain
-<img alt="FieldNotePage" src="https://github.com/user-attachments/assets/8258df0a-5c13-4476-b047-435a4be41c45" />
+
+<img alt="FieldNotePage" src="https://github.com/user-attachments/assets/b863bd6e-90b0-48e4-bf2c-3a62fbe87710" />
 
 1.	Main menu (field books, field notes, the map view, export field notes, export photos, picklist editor, settings, about).
 2.	A list of station records in the field notes view.
