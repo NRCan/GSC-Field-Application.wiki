@@ -10,7 +10,7 @@
 
 # Installing on Android / Installation sur Android
 
-<img width="50%" alt="Installing on Windows" src="https://github.com/user-attachments/assets/495e394a-a7d7-4f47-a09c-b0c9f33cee72" />
+<img width="50%" alt="Installing on Android" src="https://github.com/user-attachments/assets/495e394a-a7d7-4f47-a09c-b0c9f33cee72" />
 
 1.	Download the latest Android version from [https://github.com/NRCan/GSC-Field-Application/releases](https://can01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fgithub.com%2FNRCan%2FGSC-Field-Application%2Freleases&data=05%7C02%7Crobert.cocking%40NRCan-RNCan.gc.ca%7C01deaa1980da40b5635008de995f0624%7C05c95b3390ca49d5b644288b930b912b%7C0%7C0%7C639116830553778142%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=%2BOJtTe228B4RfJvFGC%2BwfxIJH1AKTUoCWropKIcEAho%3D&reserved=0). 
 2.	Expand the Assets section near the bottom of the page.
@@ -151,7 +151,7 @@ The About page lists the App version and Database version, the main developers a
 
 # Station Notes / Notes de Station 
 
-<img width="50%" alt="image" src="https://github.com/user-attachments/assets/e7838a26-6c32-4b60-915f-82f359eb4f72" />
+<img width="50%" alt="Station Notes" src="https://github.com/user-attachments/assets/e7838a26-6c32-4b60-915f-82f359eb4f72" />
 
 1.	Main Menu
 2.	Station record
@@ -164,3 +164,63 @@ The About page lists the App version and Database version, the main developers a
 9.	Delete this record
 10.	Save any edits made to this record
 11.	Copy this record
+
+# Drill Hole Notes / Notes sur les Trous de Forage  
+
+<img width="50%" alt="Drill Hole Notes" src="https://github.com/user-attachments/assets/faea698f-3dec-4553-9d97-0e07bdd68cb1" />
+
+1.	Main Menu
+2.	Drill Hole record
+3.	Drill Hole Name
+4.	Tap to navigate to parent record
+5.	Tap to add a new earth material
+6.	Tap to add one or many photos
+7.	Delete this record
+8.	Save any edits made to this record
+9.	Copy this record
+
+# Earth Material Notes / Notes sur les Matériaux Terrestres
+
+<img width="50%" alt="Earth Material Notes" src="https://github.com/user-attachments/assets/48ab9cd3-06ef-43a5-8fe4-440e3858960b" />
+
+1.	Main Menu
+2.	Earth Material record
+3.	Earth Material Name
+4.	Tap to navigate to parent record
+5.	Tap to add a new sample
+6.	Tap to add a new structure
+7.	Tap to add a new mineralization/alteration
+8.	Tap to add a new mineral
+9.	Tap to add a new paleoflow
+10.	Tap to add a new fossil
+11.	Delete this record
+12.	Save any edits made to this record
+13.	Copy this record
+
+# Sample Notes / Exemples de Notes
+
+<img width="50%" alt="Sample Notes" src="https://github.com/user-attachments/assets/23b9737e-c0a3-48ef-82fb-f4d53eb45533" />
+
+1.	Main Menu
+2.	Sample record
+3.	Sample Name
+4.	Tap to navigate to parent record
+5.	Delete this record
+6.	Save any edits made to this record
+7.	Copy this record
+
+# Structure Notes / Notes de Structure
+
+<img width="50%" alt="Structure Notes" src="https://github.com/user-attachments/assets/5bbcb1b5-ba78-4fc0-b531-35015c03c20b" />
+
+1.	Main Menu
+2.	Structure record
+3.	Structure Name
+4.	Tap to navigate to parent record
+5.	Delete this record
+6.	Save any edits made to this record
+7.	Copy this record
+
+# Paleoflow Notes / Notes sur le Paleoflow
+
+<img width="50%" alt="Paleoflow Notes" src="https://github.com/user-attachments/assets/79f392b1-575f-494c-960a-7c6abb56f893" />
