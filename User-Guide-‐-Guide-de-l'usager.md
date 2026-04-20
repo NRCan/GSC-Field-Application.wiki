@@ -73,5 +73,26 @@
 2.	Enter in the name of the backup file (.gpkg)
 3.	Tap the save button
 
+# Export photos / photos d'exportation
+
+<img alt="ExportPhotos" src="https://github.com/user-attachments/assets/e1271940-9af0-49e6-8a3b-e478567ae099" />
+
+1.	Tap here to export the photos collected by the field device (not an external camera)
+2.	Choose daily or all photos. 
+3.	Enter in the name of the backup file (.zip)
+4.	Tap the save button
+
+# Using the picklist editor / utiliser l'éditeur de listes de sélection
+
+<img alt="PicklistEditor" src="https://github.com/user-attachments/assets/2e5223a7-34a9-4c66-8b7f-836f0bd6bfb9" />
 
 
+1.	Main menu
+2.	The name of the table you wish to modify
+3.	The name of the field in the above table being modified
+4.	The name of the parent term being modified
+5.	The terms contained under the parent term
+6.	Tap to add a new picklist term
+7.	Tap to sort in ascending order (alphabetical)
+8.	Tap to import picklist from another geopackage
+9.	Save the current picklists	 
