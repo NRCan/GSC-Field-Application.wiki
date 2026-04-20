@@ -1,3 +1,13 @@
+# Installing on Windows / Installation sur Windows
+
+<img alt="Installing on Windows" src="https://github.com/user-attachments/assets/18264407-75bf-44cf-a89c-ac40cb5a3f93" />
+
+1.	Download the latest Windows version from [https://github.com/NRCan/GSC-Field-Application/releases](https://can01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fgithub.com%2FNRCan%2FGSC-Field-Application%2Freleases&data=05%7C02%7Crobert.cocking%40NRCan-RNCan.gc.ca%7C01deaa1980da40b5635008de995f0624%7C05c95b3390ca49d5b644288b930b912b%7C0%7C0%7C639116830553778142%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=%2BOJtTe228B4RfJvFGC%2BwfxIJH1AKTUoCWropKIcEAho%3D&reserved=0). 
+2.	Expand the Assets section near the bottom of the page
+3.	Download the Windows version to your PC, tablet or phone device.
+4.	Extract the zip file contents and navigate to that location.
+5.	Run GSCFieldApp_3.1.0.0_x64.msix (or equivalent) to install the GSC Field App. Alternatively, you can choose to run Install.ps1 with Powershell.![alt](url)
+
 # Main menu / Menu Principal
 <img alt="MainMenu" src="https://github.com/user-attachments/assets/18264407-75bf-44cf-a89c-ac40cb5a3f93" />
 
