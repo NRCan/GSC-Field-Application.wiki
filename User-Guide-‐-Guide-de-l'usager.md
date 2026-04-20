@@ -142,3 +142,25 @@ NOTE: Some Samsung phones experience the Ruler button not being fully visible. C
 The settings – allows you to turn on/off certain tables of data collection. For example, if you know you don’t have any interest in collecting drill hole data or mineralization/alteration, you can turn those tables off.
 There are some settings that allow you to optimize the device in a helicopter setting, where you need a faster refresh rate on the gps since the helicopter is travelling so fast.
 Additionally, you can customize a sample name, open the internal camera by default and customize the daily traverse increment.
+
+# About / À Propos
+
+The About page lists the App version and Database version, the main developers and, more importantly, provides links to help (if the user is connected to the Internet).
+
+<img alt="About" src="https://github.com/user-attachments/assets/b6e75415-d348-410e-b070-721feb62890e" />
+
+# Station Notes / Notes de Station 
+
+<img width="821" height="923" alt="image" src="https://github.com/user-attachments/assets/e7838a26-6c32-4b60-915f-82f359eb4f72" />
+
+1.	Main Menu
+2.	Station record
+3.	Station Name
+4.	Tap to navigate to parent record
+5.	Tap to add one or many photos 
+6.	Tap to add a new earth material
+7.	Tap to add a new environment
+8.	Tap to add a new mineralization/alteration
+9.	Delete this record
+10.	Save any edits made to this record
+11.	Copy this record
