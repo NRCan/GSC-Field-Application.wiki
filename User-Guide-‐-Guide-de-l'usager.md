@@ -258,3 +258,53 @@ The About page lists the App version and Database version, the main developers a
 7.	Save any edits made to this record
 8.	Copy this record
 
+# Fossil Notes / Notes sur les Fossiles
+
+<img width="50%" alt="Fossil Notes" src="https://github.com/user-attachments/assets/184e41b9-0ef3-44b5-a164-47d64b82f1b3" />
+
+1.	Main Menu
+2.	Fossil record
+3.	Fossil Name
+4.	Tap to navigate to parent record
+5.	Delete this record
+6.	Save any edits made to this record
+7.	Copy this record
+
+# Environment Notes / Notes sur L'Environnement
+
+<img width="50%" alt="Environment Notes" src="https://github.com/user-attachments/assets/c16233b8-1034-4e2e-998d-0b7afa42752d" />
+
+1.	Main Menu
+2.	Environment record
+3.	Environment Name
+4.	Tap to navigate to parent record
+5.	Delete this record
+6.	Save any edits made to this record
+7.	Copy this record
+
+# Photos Notes / Notes de Photos
+
+<img width="50%" alt="Photos Notes" src="https://github.com/user-attachments/assets/f1714f6a-b56f-4470-8c6a-d798acce03e3" />
+
+1.	Main Menu
+2.	Photos record
+3.	Photos Name
+4.	Tap to navigate to parent record
+5.	Take a snapshot with device
+6.	A snapshot taken with the device
+7.	Delete this record
+8.	Save any edits made to this record
+9.	Copy this record
+
+# Location Notes / Notes de Localisation
+
+<img width="50%" alt="Location Notes" src="https://github.com/user-attachments/assets/a449e451-10b8-4ba4-87fe-9dbc7d63a7c9" />
+
+1.	Main Menu
+2.	Location record
+3.	Location Name
+4.	Tap to add a new station record
+5.	Tap to add a new drill hole record
+6.	Delete this record
+7.	Save any edits made to this record
+8.	Copy this record
