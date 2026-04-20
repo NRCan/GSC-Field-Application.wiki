@@ -1,5 +1,4 @@
-<details>
-<summary>Main menu / Menu Principal</summary>
+# Main menu / Menu Principal
 <img width="218" height="424" alt="MainMenu" src="https://github.com/user-attachments/assets/18264407-75bf-44cf-a89c-ac40cb5a3f93" />
 
 1.	Field Books – Use Field Books to organize separate projects.
@@ -10,10 +9,8 @@
 6.	Picklist Editor – allows the user to modify the picklists entries, addition/subtraction/sorting the display order of certain key terms for an individual project.
 7.	Settings – turn off/on certain tables as needed.
 8.	About – Contact information for this app.
-</details>
 
-<details>
-<summary>Field books / Carnets de terrain</summary>
+#Field books / Carnets de terrain
 <img width="511" height="511" alt="FieldBookPage" src="https://github.com/user-attachments/assets/55d43e50-90df-4aa6-b882-07f80c6e927f" />
 
 1.	The currently selected field book.
@@ -25,10 +22,7 @@
 7.	Upload a field book: Restores a backup into the current field book (.gpkg or .zip)
 8.	Update selected field book to current application version: updates the selected field book to any changes in the database structure (requires a new XML structure file).
 
-</details>
-
-<details>
-<summary>Field notes / notes de terrain </summary>
+#Field notes / notes de terrain
 <img width="479" height="1012" alt="FieldNotePage" src="https://github.com/user-attachments/assets/8258df0a-5c13-4476-b047-435a4be41c45" />
 
 1.	Main menu (field books, field notes, the map view, export field notes, export photos, picklist editor, settings, about).
@@ -47,10 +41,7 @@
 14.	Expand line work to see records (0).
 15.	Click on the traverse date tabs to look at traverse data collected on different days.
 
-</details>
-
-<details>
-<summary>Map page / application navigation</summary>
+#Map page / application navigation
 
 <img width="714" height="609" alt="MapPage" src="https://github.com/user-attachments/assets/744ed731-9765-49d8-9b57-5293ece83c28" />
 
@@ -72,21 +63,3 @@
 16.	Tap to add a new layer.
 17.	Tap to see a list of all loaded layers and more options.
 18.	Tap to turn on/off gps.
-
-</details>
-
-<details>
-<summary>Field notes / notes de terrain </summary>
-</details>
-
-<details>
-<summary>Field notes / notes de terrain </summary>
-</details>
-
-<details>
-<summary>Field notes / notes de terrain </summary>
-</details>
-
-<details>
-<summary>Field notes / notes de terrain </summary>
-</details>
