@@ -8,6 +8,13 @@ Make sure to enable Chrome or Android files app the rights to install third part
 
 About page > tap on app logo 10 times in order to enable developer mode. This should add a new option the settings for user to download a debug log file for troubleshooting.
 
+## Samsung devices
+
+Some Samsung phones experience the Ruler button not being fully visible. Correct the issue with this fix:
+1. Open Settings.
+2. Navigate to Display > Screen Zoom.
+3. Set the slider to the lowest value possible.
+
 ****
 
 ## Installation - Android
@@ -17,6 +24,14 @@ Veuillez-vous assurer de donner les droits d'installer des applications tiers à
 ## Mode debug/développeur
 
 Page À propos > appuyer sur le logo de l'application dix fois afin d'activer le mode développeur. Ce mode permet d'ajoute quelques fonctionalités, dont une option de sauvegarde d'une copie du journal de debug.
+
+## Appareils Samsung 
+
+Certains appareils Samsung n'affiche pas totalement l'icône de règle dans la page de carte. Voici comment corriger ce problème d'affichage:
+
+1. Ouvrir les Configurations.
+2. Repérer le menu d'Affichage > Repérer Zoom d'écran.
+3. Ajuster la barre de zoom à sa plus petite valeure.
 
 # Version 2
 
