@@ -224,3 +224,28 @@ The About page lists the App version and Database version, the main developers a
 # Paleoflow Notes / Notes sur le Paleoflow
 
 <img width="50%" alt="Paleoflow Notes" src="https://github.com/user-attachments/assets/79f392b1-575f-494c-960a-7c6abb56f893" />
+
+1.	Main Menu
+2.	Paleoflow record
+3.	Paleoflow Name
+4.	Tap to navigate to parent record
+5.	Delete this record
+6.	Save any edits made to this record
+7.	Copy this record
+
+# Mineral Notes / Notes sur le Minérales
+
+<img width="50%" alt="Mineral Notes" src="https://github.com/user-attachments/assets/df202325-7b29-4773-9f5e-590075710868" />
+
+1.	Main Menu
+2.	Mineral record
+3.	Mineral Name
+4.	Tap to navigate to parent record
+5.	Delete this record
+6.	Save any edits made to this record
+7.	Copy this record
+
+# Mineralization-Alteration Notes / Notes sur la Minéralization-Alteration
+
+<img width="50%" alt="Mineralization-Alteration Notes" src="https://github.com/user-attachments/assets/93f78abe-f0cf-4593-b15d-719849565c88" />
+
