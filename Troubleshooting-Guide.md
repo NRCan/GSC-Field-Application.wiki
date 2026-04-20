@@ -4,9 +4,19 @@
 
 Make sure to enable Chrome or Android files app the rights to install third party package, else the installation from the .apk file won't be launched.
 
+## Debug/dev mode activation
+
+About page > tap on app logo 10 times in order to enable developer mode. This should add a new option the settings for user to download a debug log file for troubleshooting.
+
+****
+
 ## Installation - Android
 
 Veuillez-vous assurer de donner les droits d'installer des applications tiers à Chrome ou l'application Fichiers d'Android afin de compléter l'installation correctement.
+
+## Mode debug/développeur
+
+Page À propos > appuyer sur le logo de l'application dix fois afin d'activer le mode développeur. Ce mode permet d'ajoute quelques fonctionalités, dont une option de sauvegarde d'une copie du journal de debug.
 
 # Version 2
 
