@@ -151,7 +151,7 @@ The About page lists the App version and Database version, the main developers a
 
 # Station Notes / Notes de Station 
 
-<img width="40%" alt="image" src="https://github.com/user-attachments/assets/e7838a26-6c32-4b60-915f-82f359eb4f72" />
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/e7838a26-6c32-4b60-915f-82f359eb4f72" />
 
 1.	Main Menu
 2.	Station record
