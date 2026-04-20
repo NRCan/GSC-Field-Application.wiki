@@ -1,5 +1,5 @@
 # Main menu / Menu Principal
-<img width="218" height="424" alt="MainMenu" src="https://github.com/user-attachments/assets/18264407-75bf-44cf-a89c-ac40cb5a3f93" />
+<img alt="MainMenu" src="https://github.com/user-attachments/assets/18264407-75bf-44cf-a89c-ac40cb5a3f93" />
 
 1.	Field Books – Use Field Books to organize separate projects.
 2.	Field Notes – the detailed area where individual stored records on Stations, Photographs, Samples, etc. can be examined and revised.
@@ -23,7 +23,7 @@
 8.	Update selected field book to current application version: updates the selected field book to any changes in the database structure (requires a new XML structure file).
 
 # Field notes / notes de terrain
-<img width="479" height="1012" alt="FieldNotePage" src="https://github.com/user-attachments/assets/8258df0a-5c13-4476-b047-435a4be41c45" />
+<img alt="FieldNotePage" src="https://github.com/user-attachments/assets/8258df0a-5c13-4476-b047-435a4be41c45" />
 
 1.	Main menu (field books, field notes, the map view, export field notes, export photos, picklist editor, settings, about).
 2.	A list of station records in the field notes view.
@@ -43,7 +43,7 @@
 
 # Map page / application navigation
 
-<img width="714" height="609" alt="MapPage" src="https://github.com/user-attachments/assets/744ed731-9765-49d8-9b57-5293ece83c28" />
+<img alt="MapPage" src="https://github.com/user-attachments/assets/744ed731-9765-49d8-9b57-5293ece83c28" />
 
 1.	Main menu (field books, field notes, the map view, export field notes, export photos, picklist editor, settings, about).
 2.	Tap to add a station record.
@@ -64,4 +64,4 @@
 17.	Tap to see a list of all loaded layers and more options.
 18.	Tap to turn on/off gps.
 
-<img width="400" height="895" alt="2026-02-20 09_13_24-Android Emulator - pixel_5_-_api_33_5554" src="https://github.com/user-attachments/assets/71fc91fb-4501-42c3-bfd3-3b6ae28a9e10" />
+<img alt="2026-02-20 09_13_24-Android Emulator - pixel_5_-_api_33_5554" src="https://github.com/user-attachments/assets/71fc91fb-4501-42c3-bfd3-3b6ae28a9e10" />
