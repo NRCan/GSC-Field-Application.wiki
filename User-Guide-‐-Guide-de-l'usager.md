@@ -22,7 +22,7 @@
 7.	Upload a field book: Restores a backup into the current field book (.gpkg or .zip)
 8.	Update selected field book to current application version: updates the selected field book to any changes in the database structure (requires a new XML structure file).
 
-# Field notes / notes de terrain
+# Field notes / Notes de terrain
 
 <img alt="FieldNotePage" src="https://github.com/user-attachments/assets/b863bd6e-90b0-48e4-bf2c-3a62fbe87710" />
 
@@ -42,7 +42,7 @@
 14.	Expand line work to see records (0).
 15.	Click on the traverse date tabs to look at traverse data collected on different days.
 
-# Map page / application navigation
+# Map page / Application navigation
 
 <img alt="MapPage" src="https://github.com/user-attachments/assets/744ed731-9765-49d8-9b57-5293ece83c28" />
 
@@ -65,7 +65,7 @@
 17.	Tap to see a list of all loaded layers and more options.
 18.	Tap to turn on/off gps.
 
-# Export field notes / exporter des notes de terrain
+# Export field notes / Exporter des notes de terrain
 
 <img alt="ExportFieldNotes" src="https://github.com/user-attachments/assets/4ed756bc-535f-4974-bbac-238923c29e76" />
 
@@ -73,7 +73,7 @@
 2.	Enter in the name of the backup file (.gpkg)
 3.	Tap the save button
 
-# Export photos / photos d'exportation
+# Export photos / Photos d'exportation
 
 <img alt="ExportPhotos" src="https://github.com/user-attachments/assets/e1271940-9af0-49e6-8a3b-e478567ae099" />
 
@@ -82,10 +82,9 @@
 3.	Enter in the name of the backup file (.zip)
 4.	Tap the save button
 
-# Using the picklist editor / utiliser l'éditeur de listes de sélection
+# Using the picklist editor / Utiliser l'éditeur de listes de sélection
 
 <img alt="PicklistEditor" src="https://github.com/user-attachments/assets/2e5223a7-34a9-4c66-8b7f-836f0bd6bfb9" />
-
 
 1.	Main menu
 2.	The name of the table you wish to modify
@@ -95,4 +94,22 @@
 6.	Tap to add a new picklist term
 7.	Tap to sort in ascending order (alphabetical)
 8.	Tap to import picklist from another geopackage
-9.	Save the current picklists	 
+9.	Save the current picklists
+
+# Settings / Paramètres
+
+<img alt="Settings" src="https://github.com/user-attachments/assets/b6e75415-d348-410e-b070-721feb62890e" />
+
+1.	Main menu
+2.	Settings for the tables that are common between both bedrock and surficial
+3.	Settings for bedrock only
+4.	Settings for surficial only
+5.	Settings affecting the display of records
+6.	Settings related to using the gsc field app in a helicopter
+7.	Settings related to drill holes
+8.	Settings related to photos
+9.	Settings related to stations
+
+The settings – allows you to turn on/off certain tables of data collection. For example, if you know you don’t have any interest in collecting drill hole data or mineralization/alteration, you can turn those tables off.
+There are some settings that allow you to optimize the device in a helicopter setting, where you need a faster refresh rate on the gps since the helicopter is travelling so fast.
+Additionally, you can customize a sample name, open the internal camera by default and customize the daily traverse increment.
