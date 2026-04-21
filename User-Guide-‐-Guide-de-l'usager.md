@@ -355,11 +355,76 @@ ArcGIS Pro works with data differently than QGIS. It requires the data to be in 
 
 Often, a field geologist will identify a linear feature that they would like to draw on the map. This can include contacts, faults, folds.
 
-1.	Click on the ‘Tap to draw an interpretation line’ button 
-<img width="59" height="59" alt="image" src="https://github.com/user-attachments/assets/71fc5171-3164-4187-9e03-c9e1825224a9" />
-.   
-2.	The button will change to show it is in ‘draw mode’.
+1.	Click on the ‘Tap to draw an interpretation line’ button <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/71fc5171-3164-4187-9e03-c9e1825224a9" />.   
+2.	The button will change to show it is in ‘draw mode’ <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/52d217af-ca1c-4976-8fbf-37fc66eb2574" />.
 3.	Tap on the screen where you want to start the line, then point to all the vertices you wish to add.
+
+<img width="85%" alt="image" src="https://github.com/user-attachments/assets/517d4b3e-739b-45d0-8ece-12205f4c3db2" />
+
+4.	Once the line is completed, either double tap or hold the finger position for 2 seconds and lift your finger. 
+
+<img width="85%" alt="image" src="https://github.com/user-attachments/assets/beafde7d-9760-422c-a0b6-9838760b73a7" />
+
+5.	The Line attribute menu will appear. Choose the line confidence (good, moderate or poor), select a colour for the line and write any notes about the line feature.
+
+<img width="85%" alt="image" src="https://github.com/user-attachments/assets/981944ec-183f-4611-af16-70db5c566352" />
+
+# Using a Web Mapping Server (WMS) / Utilisation D'un Serveur de Cartographie Web (WMS) 
+
+**NOTE:** the use of this feature requires an Internet connection.
+
+1.	Tap the ‘Tap to add an URL of an online Web Mapping Server (WMS) <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/7283f1ac-3da6-4a24-be55-d93d32bfe10e" />.  
+2. 	Enter the WMS URL.
+
+<img width="85%" alt="image" src="https://github.com/user-attachments/assets/b72f8b1c-afd6-49e9-b03a-b43dd2cd282b" />
+
+**Note:** The following is an excellent source for a lot of basic geology data: [https://canada3d-geo.azurewebsites.net/ows?service=wms&version=1.3.0&request=GetCapabilities](https://can01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fcanada3d-geo.azurewebsites.net%2Fows%3Fservice%3Dwms%26version%3D1.3.0%26request%3DGetCapabilities&data=05%7C02%7Crobert.cocking%40NRCan-RNCan.gc.ca%7C01deaa1980da40b5635008de995f0624%7C05c95b3390ca49d5b644288b930b912b%7C0%7C0%7C639116830553818798%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=6Qg9cVrGKLnxWXMpUddIiAPijRLR6ykhrstP8enuxow%3D&reserved=0)
+
+# Using Layers (TPKs, MBTILEs, Geopackages) / Utilisation de Layers (TPKs, MBTILEs, Géopackages)
+
+1.	Tap on the ‘Tap to add a new layer’ button <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/93cd791d-3bfb-4242-851d-3423ae65f55e" />.
+2.	Use the browser to navigate to the location of your layer and select it. Click on the OK button to add the layer.
+
+**NOTE:** Loading vector features that hold more than a thousand records might affect the general performance of the app on the device, possibly causing crashes, depending on the device capabilities.
+
+# Using the Layer Manager / Utiliser le Gestionnaire de Couches
+
+Tap on ‘Tap to see a list of all loaded layers and more options’ to enter the Layer Manager.
+
+<img width="85%" alt="image" src="https://github.com/user-attachments/assets/77e06ddf-7e07-4989-83b5-38982b9c1ec8" />
+
+1.	Name of the layer
+2.	Toggle the layer on/off
+3.	Zoom into the records in the layer
+4.	Transparency of the layer (drag the marker to the left to increase transparency)
+5.	Delete this layer and all of the data stored in it
+
+# Using the QGIS Tools/ Utilisation des Outils QGIS
+
+**NOTE:** Please contact Gabriel Huot-Vézina ([gabriel.huot-vezina@rncan-nrcan.gc.ca](mailto:gabriel.huot-vezina@rncan-nrcan.gc.ca)) for access to the QGIS Tools.
+
+Install the QGIS tools.
+
+1.	Start QGIS (preferably a stable LTR release such as 3.40.4).
+2.	Click on **Plugins > Manage and Install Plugins…**
+
+<img width="85%" alt="image" src="https://github.com/user-attachments/assets/4831430a-a94a-46e6-a72e-cb40936c633c" />
+
+3.	Direct the Plugin installer to the location of the QGIS Tools ZIP file.
+
+<img width="85%" alt="image" src="https://github.com/user-attachments/assets/38a79d89-267b-47e4-91a8-d512570f3f66" />
+
+4.	Click on the Install Plugin button and click on Yes to accept the warning.
+
+<img width="85%" alt="image" src="https://github.com/user-attachments/assets/7c89efc9-398e-4a4e-ac2e-15ce638aab74" />
+
+5.	Once the tools are installed, they should appear under Plugins.
+
+<img width="85%" alt="image" src="https://github.com/user-attachments/assets/f21ef8ca-ecb2-47d7-938e-e6f8994e1a42" />
+
+6.	If the QGIS Tools do not appear under Plugins, please restart QGIS.
+
+**NOTE:** If your PC has more than one installation of QGIS (3.34.0 and 3.40.4, for example), the tools will install in both.
 
 
 
