@@ -260,7 +260,7 @@ The About page lists the App version and Database version, the main developers a
 
 # Fossil Notes / Notes sur les Fossiles
 
-<img width="75%" alt="Fossil Notes" src="https://github.com/user-attachments/assets/184e41b9-0ef3-44b5-a164-47d64b82f1b3" />
+<img width="85%" alt="Fossil Notes" src="https://github.com/user-attachments/assets/184e41b9-0ef3-44b5-a164-47d64b82f1b3" />
 
 1.	Main Menu
 2.	Fossil record
@@ -272,7 +272,7 @@ The About page lists the App version and Database version, the main developers a
 
 # Environment Notes / Notes sur L'Environnement
 
-<img width="75%" alt="Environment Notes" src="https://github.com/user-attachments/assets/c16233b8-1034-4e2e-998d-0b7afa42752d" />
+<img width="85%" alt="Environment Notes" src="https://github.com/user-attachments/assets/c16233b8-1034-4e2e-998d-0b7afa42752d" />
 
 1.	Main Menu
 2.	Environment record
@@ -284,7 +284,7 @@ The About page lists the App version and Database version, the main developers a
 
 # Photos Notes / Notes de Photos
 
-<img width="75%" alt="Photos Notes" src="https://github.com/user-attachments/assets/f1714f6a-b56f-4470-8c6a-d798acce03e3" />
+<img width="85%" alt="Photos Notes" src="https://github.com/user-attachments/assets/f1714f6a-b56f-4470-8c6a-d798acce03e3" />
 
 1.	Main Menu
 2.	Photos record
@@ -298,7 +298,7 @@ The About page lists the App version and Database version, the main developers a
 
 # Location Notes / Notes de Localisation
 
-<img width="75%" alt="Location Notes" src="https://github.com/user-attachments/assets/a449e451-10b8-4ba4-87fe-9dbc7d63a7c9" />
+<img width="85%" alt="Location Notes" src="https://github.com/user-attachments/assets/a449e451-10b8-4ba4-87fe-9dbc7d63a7c9" />
 
 1.	Main Menu
 2.	Location record
