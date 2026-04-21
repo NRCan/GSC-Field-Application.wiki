@@ -351,3 +351,15 @@ ArcGIS Pro works with data differently than QGIS. It requires the data to be in 
 
 <img width="85%" alt="image" src="https://github.com/user-attachments/assets/d5c10f9b-0247-4aa7-9c03-133b16aa8132" />
 
+# Using the Interpretation Line Feature / L'utilisation de la Ligne D'interprétation
+
+Often, a field geologist will identify a linear feature that they would like to draw on the map. This can include contacts, faults, folds.
+
+1.	Click on the ‘Tap to draw an interpretation line’ button 
+<img width="59" height="59" alt="image" src="https://github.com/user-attachments/assets/71fc5171-3164-4187-9e03-c9e1825224a9" />
+.   
+2.	The button will change to show it is in ‘draw mode’.
+3.	Tap on the screen where you want to start the line, then point to all the vertices you wish to add.
+
+
+
