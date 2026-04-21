@@ -17,12 +17,15 @@
 3.	Copy the .apk file to your Android device (probably using a USB cable or drive)
 4.	On your Android device, run the .apk file to install the GSC Field App
 
-NOTE: Some Samsung phones experience the Ruler button not being fully visible. Correct the issue with this fix: 
+**NOTE:** Some Samsung phones experience the Ruler button not being fully visible. Correct the issue with this fix: 
 1.	Open Settings.
 2.	Navigate to Display > Screen Zoom.
 3.	Set the slider to the lowest value possible.
 
 # Main menu / Menu Principal
+
+Field Books – a complete field book for a specific area of interest. This section contains all of the organizational metadata about a project.
+
 <img alt="MainMenu" src="https://github.com/user-attachments/assets/18264407-75bf-44cf-a89c-ac40cb5a3f93" />
 
 1.	Field Books – Use Field Books to organize separate projects.
@@ -30,11 +33,11 @@ NOTE: Some Samsung phones experience the Ruler button not being fully visible. C
 3.	Map – the map of the research area with all of the data plotted.
 4.	Export Field Notes – allows the user to create a full backup of the current field book.
 5.	Export Photos – allows the user to create a backup of the photos from the current field book.
-6.	Picklist Editor – allows the user to modify the picklists entries, addition/subtraction/sorting the display order of certain key terms for an individual project.
+6.	Picklist Editor – allows the user to modify the picklist entries, addition/subtraction/sorting the display order of certain key terms for an individual project.
 7.	Settings – turn off/on certain tables as needed.
 8.	About – Contact information for this app.
 
-NOTE: Some Samsung phones experience the Ruler button not being fully visible. Correct the issue with this fix:
+**NOTE:** Some Samsung phones experience the Ruler button not being fully visible. Correct the issue with this fix:
 1.	Open Settings.
 2.	Navigate to Display > Screen Zoom.
 3.	Set the slider to the lowest value possible.
@@ -100,7 +103,7 @@ NOTE: Some Samsung phones experience the Ruler button not being fully visible. C
 
 1.	Tap here to export the field notes collected by the field device (as a geopackage)
 2.	Enter in the name of the backup file (.gpkg)
-3.	Tap the save button
+3.	Tap the **save **button
 
 # Export photos / Photos d'exportation
 
@@ -109,7 +112,7 @@ NOTE: Some Samsung phones experience the Ruler button not being fully visible. C
 1.	Tap here to export the photos collected by the field device (not an external camera)
 2.	Choose daily or all photos. 
 3.	Enter in the name of the backup file (.zip)
-4.	Tap the save button
+4.	Tap the **save **button
 
 # Using the picklist editor / Utiliser l'éditeur de listes de sélection
 
@@ -166,6 +169,8 @@ The About page lists the App version and Database version, the main developers a
 11.	Copy this record
 
 # Drill Hole Notes / Notes sur les Trous de Forage  
+
+**Note:** add a drill hole by first adding a Manual XY entry from the map page then tap the blue Drill Hole +.
 
 <img width="75%" alt="Drill Hole Notes" src="https://github.com/user-attachments/assets/faea698f-3dec-4553-9d97-0e07bdd68cb1" />
 
@@ -290,7 +295,7 @@ The About page lists the App version and Database version, the main developers a
 2.	Photos record
 3.	Photos Name
 4.	Tap to navigate to parent record
-5.	Take a snapshot with device
+5.	Take a snapshot with the device
 6.	A snapshot taken with the device
 7.	Delete this record
 8.	Save any edits made to this record
@@ -311,13 +316,13 @@ The About page lists the App version and Database version, the main developers a
 
 # Using Geopackages / Utiliser les Géopackages
 
-Like MBTiles, you can create and use geopackage-formatted files in the GSC Field App. Additionally, if you create the geopackage in QGIS, you can include the same symbololgy used in QGIS in the Field App.
-NOTE: Only two projections are used in the GSC Field App. If you wish to create a geopackage, the projection of the data must be either geographic WGS 84 ([EPSG: 4326](https://epsg.io/?q=4326)) or WGS 84 / Pseudo-Mercator ([EPSG: 3857](https://epsg.io/3857)).
+Like MBTiles, you can create and use geopackage-formatted files in the GSC Field App. Additionally, if you create the geopackage in QGIS, you can include the same symbology used in QGIS in the Field App.
+**NOTE:** Only two projections are used in the GSC Field App. If you wish to create a geopackage, the projection of the data must be either geographic WGS 84 ([EPSG: 4326](https://epsg.io/?q=4326)) or WGS 84 / Pseudo-Mercator ([EPSG: 3857](https://epsg.io/3857)).
 
 # Creating Geopackages in QGIS / Création de Géopackages dans QGIS
 
-1.	In the QGIS Table of Contents, right-click on the map layer you wish to be used in a geopackage and select Export > Save As…
-2.	Set the Format to GeoPackage and name the GeoPackage
+1.	In the QGIS Table of Contents, right-click on the map layer you wish to be used in a geopackage and select **Export > Save As…**
+2.	Set the Format to **GeoPackage **and name the GeoPackage
 
 <img width="85%" alt="image" src="https://github.com/user-attachments/assets/2bf6a4b2-4953-4727-ba9b-0ea52f41bb73" />
 
@@ -328,4 +333,21 @@ NOTE: Only two projections are used in the GSC Field App. If you wish to create 
 
 # Creating Geopackages in ArcGIS Pro / Création de Géopackages dans ArcGIS Pro
 
+ArcGIS Pro works with data differently than QGIS. It requires the data to be in an SQLite database
+
+1.	Create an SQLite database with the **Create SQLite Database** command. 
+
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/48f62232-1290-4a03-b628-a03bc1cde33c" />
+
+2.	Ensure that you set the Spatial Type to ‘GeoPackage (equivalent to GeoPackage 1.3)’. The file name will change to a .gpkg
+3.	Click on the **Run **button to create the geopackage
+4.	In the Table of Contents, right-click on the layer you want to add to the geopackage and navigate to **Data > Export** Features
+
+<img width="85%" alt="image" src="https://github.com/user-attachments/assets/a933b51b-c970-4ae4-bd8a-6e6c63540990" />
+
+5.	Navigate to the location of the geopackage that you setup in Step 1 and enter the name of the layer.
+
+<img width="85%" alt="image" src="https://github.com/user-attachments/assets/180e5874-5c9a-4a4b-8b3d-02aa472b3298" />
+
+<img width="85%" alt="image" src="https://github.com/user-attachments/assets/d5c10f9b-0247-4aa7-9c03-133b16aa8132" />
 
