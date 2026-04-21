@@ -318,9 +318,12 @@ NOTE: Only two projections are used in the GSC Field App. If you wish to create 
 
 1.	In the QGIS Table of Contents, right-click on the map layer you wish to be used in a geopackage and select Export > Save As…
 2.	Set the Format to GeoPackage and name the GeoPackage
+
 <img width="85%" alt="image" src="https://github.com/user-attachments/assets/2bf6a4b2-4953-4727-ba9b-0ea52f41bb73" />
+
 3.	Set the CRS projection to either EPSG: 3857 or EPSG: 4326 (the only projections supported by the GSC Field App at this time)
 4.	Click OK to export the data
+
 <img width="85%" alt="image" src="https://github.com/user-attachments/assets/a76a29e6-5df2-4654-86d3-a50e0d294d14" />
 
 # Creating Geopackages in ArcGIS Pro / Création de Géopackages dans ArcGIS Pro
