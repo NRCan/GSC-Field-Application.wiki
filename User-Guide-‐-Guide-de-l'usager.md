@@ -1,6 +1,6 @@
 # Installing on Windows / Installation sur Windows
 
-<img width="50%" alt="Installing on Windows" src="https://github.com/user-attachments/assets/495e394a-a7d7-4f47-a09c-b0c9f33cee72" />
+<img width="75%" alt="Installing on Windows" src="https://github.com/user-attachments/assets/495e394a-a7d7-4f47-a09c-b0c9f33cee72" />
 
 1.	Download the latest Windows version from [https://github.com/NRCan/GSC-Field-Application/releases](https://can01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fgithub.com%2FNRCan%2FGSC-Field-Application%2Freleases&data=05%7C02%7Crobert.cocking%40NRCan-RNCan.gc.ca%7C01deaa1980da40b5635008de995f0624%7C05c95b3390ca49d5b644288b930b912b%7C0%7C0%7C639116830553778142%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=%2BOJtTe228B4RfJvFGC%2BwfxIJH1AKTUoCWropKIcEAho%3D&reserved=0). 
 2.	Expand the Assets section near the bottom of the page
@@ -10,7 +10,7 @@
 
 # Installing on Android / Installation sur Android
 
-<img width="50%" alt="Installing on Android" src="https://github.com/user-attachments/assets/495e394a-a7d7-4f47-a09c-b0c9f33cee72" />
+<img width="75%" alt="Installing on Android" src="https://github.com/user-attachments/assets/495e394a-a7d7-4f47-a09c-b0c9f33cee72" />
 
 1.	Download the latest Android version from [https://github.com/NRCan/GSC-Field-Application/releases](https://can01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fgithub.com%2FNRCan%2FGSC-Field-Application%2Freleases&data=05%7C02%7Crobert.cocking%40NRCan-RNCan.gc.ca%7C01deaa1980da40b5635008de995f0624%7C05c95b3390ca49d5b644288b930b912b%7C0%7C0%7C639116830553778142%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=%2BOJtTe228B4RfJvFGC%2BwfxIJH1AKTUoCWropKIcEAho%3D&reserved=0). 
 2.	Expand the Assets section near the bottom of the page.
@@ -147,11 +147,11 @@ Additionally, you can customize a sample name, open the internal camera by defau
 
 The About page lists the App version and Database version, the main developers and, more importantly, provides links to help (if the user is connected to the Internet).
 
-<img width="50%" alt="About" src="https://github.com/user-attachments/assets/f24b1b1e-4ee2-498a-87f9-f4b4e173868a" />
+<img width="75%" alt="About" src="https://github.com/user-attachments/assets/f24b1b1e-4ee2-498a-87f9-f4b4e173868a" />
 
 # Station Notes / Notes de Station 
 
-<img width="50%" alt="Station Notes" src="https://github.com/user-attachments/assets/e7838a26-6c32-4b60-915f-82f359eb4f72" />
+<img width="75%" alt="Station Notes" src="https://github.com/user-attachments/assets/e7838a26-6c32-4b60-915f-82f359eb4f72" />
 
 1.	Main Menu
 2.	Station record
@@ -167,7 +167,7 @@ The About page lists the App version and Database version, the main developers a
 
 # Drill Hole Notes / Notes sur les Trous de Forage  
 
-<img width="50%" alt="Drill Hole Notes" src="https://github.com/user-attachments/assets/faea698f-3dec-4553-9d97-0e07bdd68cb1" />
+<img width="75%" alt="Drill Hole Notes" src="https://github.com/user-attachments/assets/faea698f-3dec-4553-9d97-0e07bdd68cb1" />
 
 1.	Main Menu
 2.	Drill Hole record
@@ -181,7 +181,7 @@ The About page lists the App version and Database version, the main developers a
 
 # Earth Material Notes / Notes sur les Matériaux Terrestres
 
-<img width="50%" alt="Earth Material Notes" src="https://github.com/user-attachments/assets/48ab9cd3-06ef-43a5-8fe4-440e3858960b" />
+<img width="75%" alt="Earth Material Notes" src="https://github.com/user-attachments/assets/48ab9cd3-06ef-43a5-8fe4-440e3858960b" />
 
 1.	Main Menu
 2.	Earth Material record
@@ -199,7 +199,7 @@ The About page lists the App version and Database version, the main developers a
 
 # Sample Notes / Exemples de Notes
 
-<img width="50%" alt="Sample Notes" src="https://github.com/user-attachments/assets/23b9737e-c0a3-48ef-82fb-f4d53eb45533" />
+<img width="75%" alt="Sample Notes" src="https://github.com/user-attachments/assets/23b9737e-c0a3-48ef-82fb-f4d53eb45533" />
 
 1.	Main Menu
 2.	Sample record
@@ -211,7 +211,7 @@ The About page lists the App version and Database version, the main developers a
 
 # Structure Notes / Notes de Structure
 
-<img width="50%" alt="Structure Notes" src="https://github.com/user-attachments/assets/5bbcb1b5-ba78-4fc0-b531-35015c03c20b" />
+<img width="75%" alt="Structure Notes" src="https://github.com/user-attachments/assets/5bbcb1b5-ba78-4fc0-b531-35015c03c20b" />
 
 1.	Main Menu
 2.	Structure record
@@ -223,7 +223,7 @@ The About page lists the App version and Database version, the main developers a
 
 # Paleoflow Notes / Notes sur le Paleoflow
 
-<img width="50%" alt="Paleoflow Notes" src="https://github.com/user-attachments/assets/79f392b1-575f-494c-960a-7c6abb56f893" />
+<img width="75%" alt="Paleoflow Notes" src="https://github.com/user-attachments/assets/79f392b1-575f-494c-960a-7c6abb56f893" />
 
 1.	Main Menu
 2.	Paleoflow record
@@ -235,7 +235,7 @@ The About page lists the App version and Database version, the main developers a
 
 # Mineral Notes / Notes sur le Minérales
 
-<img width="50%" alt="Mineral Notes" src="https://github.com/user-attachments/assets/df202325-7b29-4773-9f5e-590075710868" />
+<img width="75%" alt="Mineral Notes" src="https://github.com/user-attachments/assets/df202325-7b29-4773-9f5e-590075710868" />
 
 1.	Main Menu
 2.	Mineral record
@@ -247,7 +247,7 @@ The About page lists the App version and Database version, the main developers a
 
 # Mineralization-Alteration Notes / Notes sur la Minéralization-Alteration
 
-<img width="50%" alt="Mineralization-Alteration Notes" src="https://github.com/user-attachments/assets/701cabfc-72de-49a3-948f-5206323444a6" />
+<img width="75%" alt="Mineralization-Alteration Notes" src="https://github.com/user-attachments/assets/701cabfc-72de-49a3-948f-5206323444a6" />
 
 1.	Main Menu
 2.	Mineralization/Alteration record
@@ -260,7 +260,7 @@ The About page lists the App version and Database version, the main developers a
 
 # Fossil Notes / Notes sur les Fossiles
 
-<img width="50%" alt="Fossil Notes" src="https://github.com/user-attachments/assets/184e41b9-0ef3-44b5-a164-47d64b82f1b3" />
+<img width="75%" alt="Fossil Notes" src="https://github.com/user-attachments/assets/184e41b9-0ef3-44b5-a164-47d64b82f1b3" />
 
 1.	Main Menu
 2.	Fossil record
@@ -272,7 +272,7 @@ The About page lists the App version and Database version, the main developers a
 
 # Environment Notes / Notes sur L'Environnement
 
-<img width="50%" alt="Environment Notes" src="https://github.com/user-attachments/assets/c16233b8-1034-4e2e-998d-0b7afa42752d" />
+<img width="75%" alt="Environment Notes" src="https://github.com/user-attachments/assets/c16233b8-1034-4e2e-998d-0b7afa42752d" />
 
 1.	Main Menu
 2.	Environment record
@@ -284,7 +284,7 @@ The About page lists the App version and Database version, the main developers a
 
 # Photos Notes / Notes de Photos
 
-<img width="50%" alt="Photos Notes" src="https://github.com/user-attachments/assets/f1714f6a-b56f-4470-8c6a-d798acce03e3" />
+<img width="75%" alt="Photos Notes" src="https://github.com/user-attachments/assets/f1714f6a-b56f-4470-8c6a-d798acce03e3" />
 
 1.	Main Menu
 2.	Photos record
@@ -298,7 +298,7 @@ The About page lists the App version and Database version, the main developers a
 
 # Location Notes / Notes de Localisation
 
-<img width="50%" alt="Location Notes" src="https://github.com/user-attachments/assets/a449e451-10b8-4ba4-87fe-9dbc7d63a7c9" />
+<img width="75%" alt="Location Notes" src="https://github.com/user-attachments/assets/a449e451-10b8-4ba4-87fe-9dbc7d63a7c9" />
 
 1.	Main Menu
 2.	Location record
