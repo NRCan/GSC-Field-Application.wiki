@@ -1,16 +1,18 @@
 # Installing on Windows / Installation sur Windows
 
-<img width="75%" alt="Installing on Windows" src="https://github.com/user-attachments/assets/495e394a-a7d7-4f47-a09c-b0c9f33cee72" />
+<img width="85%" alt="InstallWindows1" src="https://github.com/user-attachments/assets/4416f1d9-427f-4d53-b091-a90be929d1c0" />
 
 1.	Download the latest Windows version from [https://github.com/NRCan/GSC-Field-Application/releases](https://can01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fgithub.com%2FNRCan%2FGSC-Field-Application%2Freleases&data=05%7C02%7Crobert.cocking%40NRCan-RNCan.gc.ca%7C01deaa1980da40b5635008de995f0624%7C05c95b3390ca49d5b644288b930b912b%7C0%7C0%7C639116830553778142%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=%2BOJtTe228B4RfJvFGC%2BwfxIJH1AKTUoCWropKIcEAho%3D&reserved=0). 
 2.	Expand the Assets section near the bottom of the page
 3.	Download the Windows version to your PC, tablet or phone device.
 4.	Extract the zip file contents and navigate to that location.
-5.	Run GSCFieldApp_3.1.0.0_x64.msix (or equivalent) to install the GSC Field App. Alternatively, you can choose to run Install.ps1 with Powershell.
+5.	Run GSCFieldApp_3.1.0.0_x64.msix (or equivalent) to install the GSC Field App. Alternatively, you can run Install.ps1 with Powershell.
+
+<img width="8****5%" alt="InstallWindows2" src="https://github.com/user-attachments/assets/7a83e590-bd54-45ad-94b7-dd8de0e3b53c" />
 
 # Installing on Android / Installation sur Android
 
-<img width="75%" alt="Installing on Android" src="https://github.com/user-attachments/assets/495e394a-a7d7-4f47-a09c-b0c9f33cee72" />
+<img width="85%" alt="InstallAndroid1" src="https://github.com/user-attachments/assets/7872e313-87ae-41f4-acca-ebc62b1a8531" />
 
 1.	Download the latest Android version from [https://github.com/NRCan/GSC-Field-Application/releases](https://can01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fgithub.com%2FNRCan%2FGSC-Field-Application%2Freleases&data=05%7C02%7Crobert.cocking%40NRCan-RNCan.gc.ca%7C01deaa1980da40b5635008de995f0624%7C05c95b3390ca49d5b644288b930b912b%7C0%7C0%7C639116830553778142%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=%2BOJtTe228B4RfJvFGC%2BwfxIJH1AKTUoCWropKIcEAho%3D&reserved=0). 
 2.	Expand the Assets section near the bottom of the page.
@@ -109,10 +111,12 @@ Field Books – a complete field book for a specific area of interest. This sect
 
 <img alt="ExportPhotos" src="https://github.com/user-attachments/assets/e1271940-9af0-49e6-8a3b-e478567ae099" />
 
-1.	Tap here to export the photos collected by the field device (not an external camera)
+1.	Tap here to export the photos collected by the field device (not an external camera).
 2.	Choose daily or all photos. 
-3.	Enter in the name of the backup file (.zip)
-4.	Tap the **save **button
+3.	Enter the name of the backup file (.zip).
+4.	Tap the **save** button.
+
+<img width="85%" alt="ExportPhotos" src="https://github.com/user-attachments/assets/0effc743-960e-4344-80ad-23cc87d02387" />
 
 # Using the picklist editor / Utiliser l'éditeur de listes de sélection
 
