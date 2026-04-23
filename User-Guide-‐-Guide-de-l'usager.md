@@ -8,7 +8,7 @@
 4.	Extract the zip file contents and navigate to that location.
 5.	Run GSCFieldApp_3.1.0.0_x64.msix (or equivalent) to install the GSC Field App. Alternatively, you can run Install.ps1 with Powershell.
 
-<img width="8****5%" alt="InstallWindows2" src="https://github.com/user-attachments/assets/7a83e590-bd54-45ad-94b7-dd8de0e3b53c" />
+<img width="85%" alt="InstallWindows2" src="https://github.com/user-attachments/assets/7a83e590-bd54-45ad-94b7-dd8de0e3b53c" />
 
 # Installing on Android / Installation sur Android
 
@@ -105,7 +105,7 @@ Field Books – a complete field book for a specific area of interest. This sect
 
 1.	Tap here to export the field notes collected by the field device (as a geopackage)
 2.	Enter in the name of the backup file (.gpkg)
-3.	Tap the **save **button
+3.	Tap the **save** button
 
 # Export photos / Photos d'exportation
 
@@ -326,14 +326,14 @@ Like MBTiles, you can create and use geopackage-formatted files in the GSC Field
 # Creating Geopackages in QGIS / Création de Géopackages dans QGIS
 
 1.	In the QGIS Table of Contents, right-click on the map layer you wish to be used in a geopackage and select **Export > Save As…**
-2.	Set the Format to **GeoPackage **and name the GeoPackage
+2.	Set the Format to **GeoPackage** and name the GeoPackage
 
-<img width="85%" alt="image" src="https://github.com/user-attachments/assets/2bf6a4b2-4953-4727-ba9b-0ea52f41bb73" />
+<img width="75%" alt="CreatingGeopackagesQGIS1" src="https://github.com/user-attachments/assets/9ecdff46-582d-4d66-9ed2-4b38a374bce3" />
 
 3.	Set the CRS projection to either EPSG: 3857 or EPSG: 4326 (the only projections supported by the GSC Field App at this time)
 4.	Click OK to export the data
 
-<img width="85%" alt="image" src="https://github.com/user-attachments/assets/a76a29e6-5df2-4654-86d3-a50e0d294d14" />
+<img width="75%" alt="CreatingGeopackagesQGIS2" src="https://github.com/user-attachments/assets/527f553a-dba2-4d1b-87de-48d6613bd33a" />
 
 # Creating Geopackages in ArcGIS Pro / Création de Géopackages dans ArcGIS Pro
 
@@ -353,7 +353,7 @@ ArcGIS Pro works with data differently than QGIS. It requires the data to be in 
 
 <img width="85%" alt="image" src="https://github.com/user-attachments/assets/180e5874-5c9a-4a4b-8b3d-02aa472b3298" />
 
-<img width="85%" alt="image" src="https://github.com/user-attachments/assets/d5c10f9b-0247-4aa7-9c03-133b16aa8132" />
+<img width="85%" alt="CreatingGeopackagesArcGISPro1" src="https://github.com/user-attachments/assets/3a8918d0-e812-4989-87e0-1ad63e8d6865" />
 
 # Using the Interpretation Line Feature / L'utilisation de la Ligne D'interprétation
 
@@ -412,19 +412,19 @@ Install the QGIS tools.
 1.	Start QGIS (preferably a stable LTR release such as 3.40.4).
 2.	Click on **Plugins > Manage and Install Plugins…**
 
-<img width="85%" alt="image" src="https://github.com/user-attachments/assets/4831430a-a94a-46e6-a72e-cb40936c633c" />
+<img width="85%" alt="UsingQGISTools1" src="https://github.com/user-attachments/assets/0e333d55-8840-4244-8b0a-4befcc7a3942" />
 
 3.	Direct the Plugin installer to the location of the QGIS Tools ZIP file.
 
-<img width="85%" alt="image" src="https://github.com/user-attachments/assets/38a79d89-267b-47e4-91a8-d512570f3f66" />
+<img width="85%" alt="UsingQGISTools2" src="https://github.com/user-attachments/assets/e6556b51-24e5-4a31-b372-056804ad4686" />
 
 4.	Click on the Install Plugin button and click on Yes to accept the warning.
 
-<img width="85%" alt="image" src="https://github.com/user-attachments/assets/7c89efc9-398e-4a4e-ac2e-15ce638aab74" />
+<img width="85%" alt="UsingQGISTools3" src="https://github.com/user-attachments/assets/0857e210-13eb-4d98-a0f1-929821726b98" />
 
 5.	Once the tools are installed, they should appear under Plugins.
 
-<img width="85%" alt="image" src="https://github.com/user-attachments/assets/f21ef8ca-ecb2-47d7-938e-e6f8994e1a42" />
+<img width="85%" alt="UsingQGISTools4" src="https://github.com/user-attachments/assets/491be65e-19bf-4762-a64e-4412f91a8555" />
 
 6.	If the QGIS Tools do not appear under Plugins, please restart QGIS.
 
