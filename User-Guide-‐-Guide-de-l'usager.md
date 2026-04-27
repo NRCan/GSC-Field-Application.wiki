@@ -351,9 +351,9 @@ ArcGIS Pro works with data differently than QGIS. It requires the data to be in 
 
 5.	Navigate to the location of the geopackage that you setup in Step 1 and enter the name of the layer.
 
-<img width="85%" alt="image" src="https://github.com/user-attachments/assets/180e5874-5c9a-4a4b-8b3d-02aa472b3298" />
+<img width="35%" alt="image" src="https://github.com/user-attachments/assets/180e5874-5c9a-4a4b-8b3d-02aa472b3298" />
 
-<img width="85%" alt="CreatingGeopackagesArcGISPro1" src="https://github.com/user-attachments/assets/3a8918d0-e812-4989-87e0-1ad63e8d6865" />
+<img width="35%" alt="CreatingGeopackagesArcGISPro1" src="https://github.com/user-attachments/assets/3a8918d0-e812-4989-87e0-1ad63e8d6865" />
 
 # Using the Interpretation Line Feature / L'utilisation de la Ligne D'interprétation
 
