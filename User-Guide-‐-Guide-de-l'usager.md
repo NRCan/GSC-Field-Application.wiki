@@ -8,7 +8,7 @@
 4.	Extract the zip file contents and navigate to that location.
 5.	Run GSCFieldApp_3.1.0.0_x64.msix (or equivalent) to install the GSC Field App. Alternatively, you can run Install.ps1 with Powershell.
 
-<img width="85%" alt="InstallWindows2" src="https://github.com/user-attachments/assets/7a83e590-bd54-45ad-94b7-dd8de0e3b53c" />
+<img width="35%" alt="InstallWindows2" src="https://github.com/user-attachments/assets/7a83e590-bd54-45ad-94b7-dd8de0e3b53c" />
 
 # Installing on Android / Installation sur Android
 
