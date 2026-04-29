@@ -154,7 +154,8 @@ Additionally, you can customize a sample name, open the internal camera by defau
 
 The About page lists the App version and Database version, the main developers and, more importantly, provides links to help (if the user is connected to the Internet).
 
-<img width="75%" alt="About" src="https://github.com/user-attachments/assets/f24b1b1e-4ee2-498a-87f9-f4b4e173868a" />
+<img alt="2026-04-29 10_03_00-Android Emulator - pixel_5_-_api_33_5554" src="https://github.com/user-attachments/assets/2b655be3-e649-4285-bbf4-6ce3bdd00913" />
+
 
 # Station Notes / Notes de Station 
 
