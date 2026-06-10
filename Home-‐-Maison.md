@@ -8,6 +8,7 @@
 * [GSC Field App Users Guide](https://github.com/NRCan/GSC-Field-Application/blob/master/Documents/GSC%20FIELD%20APP%20GUIDE.pdf)
 * [Field Conceptual Database Schema](https://github.com/NRCan/GSC-Field-Application/blob/main/Documents/GSC%20Field%20App%20Data%20Model%20Concept.pdf)
 * [Field Database Schema Diagram](https://github.com/NRCan/GSC-Field-Application/blob/main/Documents/GSC%20Field%20App%20Data%20Model.pdf)
+* [MapTile Zoom Levels Explained](https://docs.maptiler.com/guides/how-maps-work/map-resolution/)
 
 ## Videos
 
@@ -46,6 +47,7 @@ More [information about](https://github.com/NRCan/GSC-Field-Application/wiki/Tro
 * [Guide de l'usager de l'application](https://github.com/NRCan/GSC-Field-Application/blob/master/Documents/GSC%20FIELD%20APP%20GUIDE.pdf)
 * [Schéma conceptuel de base de données](https://github.com/NRCan/GSC-Field-Application/blob/main/Documents/GSC%20Field%20App%20Data%20Model%20Concept.pdf)
 * [Diagramme du schéma de base de données](https://github.com/NRCan/GSC-Field-Application/blob/main/Documents/GSC%20Field%20App%20Data%20Model.pdf)
+* [Explication des niveaux de zoom de MapTile](https://docs.maptiler.com/guides/how-maps-work/map-resolution/)
 
 ## Vidéos
 
