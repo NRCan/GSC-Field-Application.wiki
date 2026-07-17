@@ -28,7 +28,7 @@ More [information about](https://github.com/NRCan/GSC-Field-Application/wiki/Tro
 * [GanFeld user guide: a map-based field data capture system for geologists](https://geoscan.nrcan.gc.ca/starweb/geoscan/servlet.starweb?path=geoscan/shorte.web&search1=R=226214)
 
 ### FieldLog (Autocad with Apple Newton)
-* [The design of GSC FieldLog: ontology-based software for computer-aided geological field mapping](https://geoscan.nrcan.gc.ca/starweb/geoscan/servlet.starweb?path=geoscan/shorte.web&search1=R=209183)
+* [The design of GSC FieldLog: ontology-based software for computer-aided geological field mapping](https://doi.org/10.1016/j.cageo.2003.08.009)
 * [Fieldlog v. 3.0: user's guide and reference](https://doi.org/10.4095/212056)
 * [FieldLog: field data management software for field geologists](https://ostrnrcan-dostrncan.canada.ca/handle/1845/185397)
 
