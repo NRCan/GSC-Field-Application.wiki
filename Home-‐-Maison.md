@@ -66,9 +66,9 @@ Plus d'[information](https://github.com/NRCan/GSC-Field-Application/wiki/Trouble
 * [GanFeld guide de l'usager: un système de collecte de donnée cartographique pour géologue](https://geoscan.nrcan.gc.ca/starweb/geoscan/servlet.starweb?path=geoscan/shorte.web&search1=R=226214)
 
 ### FieldLog (Autocad avec Apple Newton)
-* [Concept du FieldLog de la CGC: ontologie du logiciel d'aide à la cartographie sur le terrain](https://geoscan.nrcan.gc.ca/starweb/geoscan/servlet.starweb?path=geoscan/shorte.web&search1=R=209183)
-* [Fieldlog v. 3.0: guide de l'usager et références](https://geoscan.nrcan.gc.ca/starweb/geoscan/servlet.starweb?path=geoscan/shorte.web&search1=R=212056)
-* [FieldLog: Logiciel de gestion de données terrain pour géologues](https://geoscan.nrcan.gc.ca/starweb/geoscan/servlet.starweb?path=geoscan/shorte.web&search1=R=212245)
+* [Concept du FieldLog de la CGC: ontologie du logiciel d'aide à la cartographie sur le terrain](https://doi.org/10.1016/j.cageo.2003.08.009)
+* [Fieldlog v. 3.0: guide de l'usager et références](https://doi.org/10.4095/212056)
+* [FieldLog: Logiciel de gestion de données terrain pour géologues](https://ostrnrcan-dostrncan.canada.ca/handle/1845/1853975)
 
 ## Idées lecture
 
